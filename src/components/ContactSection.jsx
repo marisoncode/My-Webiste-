@@ -111,7 +111,7 @@ export default function ContactSection({
   );
 
   return (
-    <section id="contact" className="py-10 sm:py-14 md:py-16 relative bg-zinc-50 dark:bg-zinc-900 border-t border-zinc-200/80 dark:border-zinc-800 overflow-hidden select-none transition-colors duration-300">
+    <section id="contact" className="py-10 sm:py-14 md:py-16 relative bg-brand-light dark:bg-zinc-900 border-t border-zinc-200/80 dark:border-zinc-800 overflow-hidden select-none transition-colors duration-300">
       
       {/* Subtle Ambient Floating Bubbles (Desktop only) */}
       <div className="hidden md:block absolute top-10 left-12 w-16 h-16 rounded-full border border-teal-400/30 bg-teal-400/10 backdrop-blur-xs animate-float-slow pointer-events-none" />
@@ -125,9 +125,9 @@ export default function ContactSection({
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-[#07292B] dark:text-[#25A727] text-xs font-bold uppercase tracking-wider shadow-xs"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-[#06383B] dark:text-[#16B83B] text-xs font-bold uppercase tracking-wider shadow-xs"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#25A727]" />
+            <Sparkles className="w-3.5 h-3.5 text-[#16B83B]" />
             Contact Us
           </motion.div>
 
@@ -139,7 +139,7 @@ export default function ContactSection({
             className="text-3xl sm:text-4xl md:text-5xl font-black text-zinc-950 dark:text-white tracking-tight leading-[1.12] font-display"
           >
             Have an Idea? <br />
-            <span className="text-[#19A12B]">
+            <span className="text-[#16B83B]">
               Let's Make It Happen.
             </span>
           </motion.h2>
@@ -162,7 +162,7 @@ export default function ContactSection({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundFx.playWaterSplash()}
-              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#25A727] hover:bg-[#19A12B] text-white font-black text-xs uppercase tracking-wider shadow-sm hover:scale-105 active:scale-95 transition-all group"
+              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-brand-highlight hover:brightness-105 text-white font-black text-xs uppercase tracking-wider shadow-sm hover:scale-105 active:scale-95 transition-all group"
             >
               <MessageCircle className="w-4 h-4 text-white" />
               <span>Chat With Us on WhatsApp</span>
@@ -176,13 +176,13 @@ export default function ContactSection({
           
           {/* Left Side (6 cols): Contact Form */}
           <div className="lg:col-span-6 flex flex-col">
-            <div className="h-full rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] overflow-hidden shadow-sm transition-all duration-300 flex flex-col">
+            <div className="h-full rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#16B83B] overflow-hidden shadow-sm transition-all duration-300 flex flex-col">
               {/* Matching Card Header Bar */}
               <div className="px-6 py-3.5 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-2">
-                <span className="text-xs sm:text-sm font-bold text-[#07292B] dark:text-white">
+                <span className="text-xs sm:text-sm font-bold text-[#06383B] dark:text-white">
                   {isAcademy ? 'Course Admission Enquiry' : 'Project Enquiry'}
                 </span>
-                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] text-[#19A12B] dark:text-[#25A727] border border-teal-200 dark:border-[#0d4a4c]">
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#06383B] text-[#16B83B] dark:text-[#16B83B] border border-teal-200 dark:border-[#0B292D]">
                   Replies in 2 hrs
                 </span>
               </div>
@@ -194,18 +194,18 @@ export default function ContactSection({
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-10 space-y-4"
                 >
-                  <div className="w-16 h-16 rounded-full bg-teal-50 dark:bg-[#07292B] text-[#25A727] mx-auto flex items-center justify-center">
+                  <div className="w-16 h-16 rounded-full bg-teal-50 dark:bg-[#06383B] text-[#16B83B] mx-auto flex items-center justify-center">
                     <CheckCircle2 className="w-10 h-10" />
                   </div>
                   <h3 className="text-2xl font-black text-zinc-950 dark:text-white font-display">
                     Message Sent!
                   </h3>
                   <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                    Thank you! Hello World Studio will reply to <span className="font-bold text-[#25A727]">{formData.email}</span> within 2 hours.
+                    Thank you! Hello World Studio will reply to <span className="font-bold text-[#16B83B]">{formData.email}</span> within 2 hours.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="px-6 py-2.5 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white text-xs font-bold uppercase tracking-wider transition-colors"
+                    className="px-6 py-2.5 rounded-full bg-brand-gradient hover:brightness-105 text-white text-xs font-bold uppercase tracking-wider transition-colors"
                   >
                     Send Another
                   </button>
@@ -215,7 +215,7 @@ export default function ContactSection({
                   {/* Row 1: Your Name & Your Email */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#07292B] dark:text-zinc-300 mb-1.5">
+                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#06383B] dark:text-zinc-300 mb-1.5">
                         Your Name *
                       </label>
                       <input
@@ -225,11 +225,11 @@ export default function ContactSection({
                         placeholder="e.g. Karthik"
                         value={formData.name}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#25A727] focus:ring-2 focus:ring-[#25A727]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
+                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#16B83B] focus:ring-2 focus:ring-[#16B83B]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
                       />
                     </div>
                     <div>
-                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#07292B] dark:text-zinc-300 mb-1.5">
+                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#06383B] dark:text-zinc-300 mb-1.5">
                         Your Email *
                       </label>
                       <input
@@ -239,7 +239,7 @@ export default function ContactSection({
                         placeholder="you@example.com"
                         value={formData.email}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#25A727] focus:ring-2 focus:ring-[#25A727]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
+                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#16B83B] focus:ring-2 focus:ring-[#16B83B]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
                       />
                     </div>
                   </div>
@@ -247,7 +247,7 @@ export default function ContactSection({
                   {/* Row 2: Your Business Name & Select Service */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#07292B] dark:text-zinc-300 mb-1.5">
+                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#06383B] dark:text-zinc-300 mb-1.5">
                         {isAcademy ? 'Preferred Batch' : 'Business Name'}
                       </label>
                       <input
@@ -256,18 +256,18 @@ export default function ContactSection({
                         placeholder={isAcademy ? 'Weekday / Weekend' : 'Your Shop / Brand'}
                         value={formData.businessName}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#25A727] focus:ring-2 focus:ring-[#25A727]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
+                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#16B83B] focus:ring-2 focus:ring-[#16B83B]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all"
                       />
                     </div>
                     <div>
-                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#07292B] dark:text-zinc-300 mb-1.5">
+                      <label className="block text-[11px] font-bold uppercase tracking-wider text-[#06383B] dark:text-zinc-300 mb-1.5">
                         {isAcademy ? 'Select Course' : 'Service Needed'}
                       </label>
                       <select
                         name="service"
                         value={formData.service}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white text-sm focus:outline-none focus:border-[#25A727] focus:ring-2 focus:ring-[#25A727]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all cursor-pointer"
+                        className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white text-sm focus:outline-none focus:border-[#16B83B] focus:ring-2 focus:ring-[#16B83B]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all cursor-pointer"
                       >
                         {servicesList.map((srv, i) => (
                           <option key={i} value={srv}>
@@ -280,7 +280,7 @@ export default function ContactSection({
 
                   {/* Row 3: Tell us about your project... */}
                   <div>
-                    <label className="block text-[11px] font-bold uppercase tracking-wider text-[#07292B] dark:text-zinc-300 mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-[#06383B] dark:text-zinc-300 mb-1.5">
                       Project Details *
                     </label>
                     <textarea
@@ -290,7 +290,7 @@ export default function ContactSection({
                       placeholder="Tell us what you want to build..."
                       value={formData.description}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#25A727] focus:ring-2 focus:ring-[#25A727]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all resize-none"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-950 dark:text-white placeholder-zinc-400 text-sm focus:outline-none focus:border-[#16B83B] focus:ring-2 focus:ring-[#16B83B]/20 focus:bg-white dark:focus:bg-zinc-950 transition-all resize-none"
                     />
                   </div>
 
@@ -298,7 +298,7 @@ export default function ContactSection({
                   <button
                     type="submit"
                     disabled={loading}
-                    className="w-full py-3.5 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white font-black text-xs sm:text-sm uppercase tracking-wider shadow-sm flex items-center justify-center gap-2 group transition-all duration-200 active:scale-98"
+                    className="w-full py-3.5 rounded-full bg-brand-gradient hover:brightness-105 text-white font-black text-xs sm:text-sm uppercase tracking-wider shadow-sm flex items-center justify-center gap-2 group transition-all duration-200 active:scale-98"
                   >
                     {loading ? (
                       <span>Sending...</span>
@@ -317,17 +317,17 @@ export default function ContactSection({
 
           {/* Right Side (6 cols): Google Map Location */}
           <div className="lg:col-span-6 flex flex-col">
-            <div className="h-full rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] overflow-hidden shadow-sm transition-all duration-300 flex flex-col">
+            <div className="h-full rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#16B83B] overflow-hidden shadow-sm transition-all duration-300 flex flex-col">
               <div className="px-5 py-3.5 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#07292B] dark:text-white">
-                  <MapPin className="w-4 h-4 text-[#25A727] shrink-0" />
+                <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#06383B] dark:text-white">
+                  <MapPin className="w-4 h-4 text-[#16B83B] shrink-0" />
                   <span>Hello World Studio • Location</span>
                 </div>
                 <a
                   href="https://www.google.com/maps?q=12.03294690852925,79.84921239899458"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[11px] font-bold text-[#25A727] hover:underline"
+                  className="text-[11px] font-bold text-[#16B83B] hover:underline"
                 >
                   Open in Maps →
                 </a>

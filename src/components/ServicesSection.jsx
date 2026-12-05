@@ -70,12 +70,12 @@ export default function ServicesSection({ onSelectService, siteMode = 'studio' }
             {isAcademy ? (
               <>
                 Live Online Courses for <br />
-                <span className="text-[#19A12B]">Modern Tech Careers.</span>
+                <span className="text-[#16B83B]">Modern Tech Careers.</span>
               </>
             ) : (
               <>
                 End-to-End Web Solutions for <br />
-                <span className="text-[#19A12B]">Your Business Growth.</span>
+                <span className="text-[#16B83B]">Your Business Growth.</span>
               </>
             )}
           </motion.h2>
@@ -166,7 +166,7 @@ export default function ServicesSection({ onSelectService, siteMode = 'studio' }
 
                       <button
                         onClick={() => scrollToContact(service.title)}
-                        className="px-3.5 py-1.5 rounded-full bg-[#07292B] hover:bg-[#25A727] inline-flex items-center gap-1.5 text-xs font-bold text-white transition-all shadow-xs"
+                        className="px-3.5 py-1.5 rounded-full bg-brand-gradient hover:brightness-105 inline-flex items-center gap-1.5 text-xs font-bold text-white transition-all shadow-xs"
                       >
                         <span>{isAcademy ? 'Enroll' : 'Select'}</span>
                         <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />

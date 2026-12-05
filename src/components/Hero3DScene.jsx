@@ -23,21 +23,21 @@ export default function Hero3DScene() {
     container.appendChild(renderer.domElement);
 
     // 2. Oceanic Ambient & Directional Lighting
-    const ambientLight = new THREE.AmbientLight(0x0a2540, 2.2);
+    const ambientLight = new THREE.AmbientLight(0x06383B, 2.2);
     scene.add(ambientLight);
 
     // Cyan Bioluminescent Rim Light (Top-Front)
-    const cyanLight = new THREE.DirectionalLight(0x00d2ff, 4.0);
+    const cyanLight = new THREE.DirectionalLight(0x8BE23F, 4.0);
     cyanLight.position.set(2, 4, 4);
     scene.add(cyanLight);
 
     // Deep Azure Fill Light (Bottom-Back)
-    const azureLight = new THREE.DirectionalLight(0x0284c7, 3.0);
+    const azureLight = new THREE.DirectionalLight(0x087B43, 3.0);
     azureLight.position.set(-3, -2, 2);
     scene.add(azureLight);
 
     // Point light inside whale path for intense eye & crest reflection
-    const pointLight = new THREE.PointLight(0x38bdf8, 2.5, 12);
+    const pointLight = new THREE.PointLight(0x16B83B, 2.5, 12);
     pointLight.position.set(0, 1.2, 3);
     scene.add(pointLight);
 
@@ -49,8 +49,8 @@ export default function Hero3DScene() {
 
     // Shaders / Materials for Oceanic Bioluminescent Whale
     const whaleSkinMat = new THREE.MeshPhysicalMaterial({
-      color: 0x061a40,
-      emissive: 0x023e8a,
+      color: 0x06383B,
+      emissive: 0x087B43,
       emissiveIntensity: 0.35,
       roughness: 0.2,
       metalness: 0.3,
@@ -60,15 +60,15 @@ export default function Hero3DScene() {
     });
 
     const ventralFurrowsMat = new THREE.MeshStandardMaterial({
-      color: 0x38bdf8,
-      emissive: 0x00d2ff,
+      color: 0x16B83B,
+      emissive: 0x8BE23F,
       emissiveIntensity: 0.6,
       roughness: 0.3,
       metalness: 0.1
     });
 
     const glowAccentMat = new THREE.MeshBasicMaterial({
-      color: 0x00d2ff,
+      color: 0x8BE23F,
       wireframe: false
     });
 
@@ -101,7 +101,7 @@ export default function Hero3DScene() {
     const eyeGeo = new THREE.SphereGeometry(0.065, 16, 16);
     const eyeMat = new THREE.MeshStandardMaterial({
       color: 0xffffff,
-      emissive: 0x00d2ff,
+      emissive: 0x8BE23F,
       emissiveIntensity: 3.5,
       roughness: 0.05
     });
@@ -210,7 +210,7 @@ export default function Hero3DScene() {
     // Outer Soft Fluid Ring
     const ringGeo1 = new THREE.TorusGeometry(2.6, 0.04, 16, 120);
     const ringMat1 = new THREE.MeshBasicMaterial({
-      color: 0x00d2ff,
+      color: 0x8BE23F,
       transparent: true,
       opacity: 0.55
     });
@@ -221,7 +221,7 @@ export default function Hero3DScene() {
     // Inner Radiant Ring
     const ringGeo2 = new THREE.TorusGeometry(2.1, 0.03, 16, 120);
     const ringMat2 = new THREE.MeshBasicMaterial({
-      color: 0x38bdf8,
+      color: 0x16B83B,
       transparent: true,
       opacity: 0.7
     });
@@ -238,9 +238,9 @@ export default function Hero3DScene() {
     const particleColors = new Float32Array(particlesCount * 3);
 
     const glowTones = [
-      new THREE.Color('#00d2ff'),
-      new THREE.Color('#38bdf8'),
-      new THREE.Color('#7dd3fc'),
+      new THREE.Color('#8BE23F'),
+      new THREE.Color('#16B83B'),
+      new THREE.Color('#8BE23F'),
       new THREE.Color('#ffffff')
     ];
 

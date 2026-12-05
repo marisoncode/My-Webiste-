@@ -25,7 +25,7 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
   const isAcademy = siteMode === 'academy';
 
   return (
-    <section id="hero" className="relative pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-30 lg:pb-16 overflow-hidden bg-[#fafaf9] dark:bg-zinc-950 flex flex-col justify-center select-none transition-colors duration-300">
+    <section id="hero" className="relative pt-24 pb-10 sm:pt-28 sm:pb-14 lg:pt-30 lg:pb-16 overflow-hidden bg-brand-light dark:bg-zinc-950 flex flex-col justify-center select-none transition-colors duration-300">
       
       {/* 1. Ambient Studio Background Glows (Hidden on small mobile for clean layout) */}
       <div className="hidden sm:block absolute top-1/4 left-1/3 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] rounded-full bg-teal-400/10 pointer-events-none z-0 blur-[130px]" />
@@ -44,9 +44,9 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                   soundFx.playClick();
                   onBackHome();
                 }}
-                className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] text-xs font-bold text-zinc-700 dark:text-zinc-200 transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#16B83B] text-xs font-bold text-zinc-700 dark:text-zinc-200 transition-colors"
               >
-                <ArrowLeft className="w-3.5 h-3.5 text-[#25A727]" />
+                <ArrowLeft className="w-3.5 h-3.5 text-[#16B83B]" />
                 <span>Back to Home</span>
               </button>
             )}
@@ -57,7 +57,7 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                   soundFx.playClick();
                   onSelectMode(isAcademy ? 'studio' : 'academy');
                 }}
-                className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white text-xs font-bold transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-gradient hover:brightness-105 text-white text-xs font-bold transition-colors"
               >
                 <span>{isAcademy ? 'Switch to Web Design & SEO' : 'Switch to Online Coding Academy'}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -80,15 +80,15 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
               
               {/* Status Pill */}
               <div
-                className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] transition-all cursor-pointer group shadow-xs"
+                className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#16B83B] transition-all cursor-pointer group shadow-xs"
                 onClick={() => {
                   const el = document.getElementById('services');
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
                 onMouseEnter={() => soundFx.playPop()}
               >
-                <span className="w-2 h-2 rounded-full bg-[#25A727] animate-pulse" />
-                <span className="text-xs font-bold text-[#07292B] dark:text-zinc-200 tracking-wide font-sans">
+                <span className="w-2 h-2 rounded-full bg-[#16B83B] animate-pulse" />
+                <span className="text-xs font-bold text-[#06383B] dark:text-zinc-200 tracking-wide font-sans">
                   {isAcademy
                     ? 'Hello World Academy ✦ 100% Live Online Classes'
                     : 'Hello World Studio ✦ Web Design, SEO & Maps'}
@@ -100,12 +100,12 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                 {isAcademy ? (
                   <>
                     Learn Coding Live. <br />
-                    <span className="text-[#19A12B]">Build Real Projects.</span>
+                    <span className="text-[#16B83B]">Build Real Projects.</span>
                   </>
                 ) : (
                   <>
                     We Design Websites <br />
-                    <span className="text-[#19A12B]">That Bring You Clients.</span>
+                    <span className="text-[#16B83B]">That Bring You Clients.</span>
                   </>
                 )}
               </h1>
@@ -127,7 +127,7 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                       if (el) el.scrollIntoView({ behavior: 'smooth' });
                     }}
                     onMouseEnter={() => soundFx.playPop()}
-                    className="px-8 py-3.5 rounded-full bg-teal-600 hover:bg-teal-700 text-white font-black text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2 group shadow-sm hover:scale-[1.02] active:scale-[0.98] transition-all"
+                    className="px-8 py-3.5 rounded-full bg-brand-gradient text-white font-black text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2 group shadow-lg shadow-[#16B83B]/20 hover:-translate-y-0.5 hover:scale-[1.02] active:scale-[0.98] transition-all"
                   >
                     <span>{isAcademy ? 'Join Online Class' : "Let's Build Something"}</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -200,10 +200,10 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                           soundFx.playClick();
                           document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
                         }}
-                        className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-4 group"
+                        className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-[#16B83B] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-4 group"
                       >
                         <div className="flex items-center gap-4 min-w-0">
-                          <div className="w-11 h-11 rounded-xl bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#0d4a4c] text-[#19A12B] group-hover:bg-[#25A727] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                          <div className="w-11 h-11 rounded-xl bg-teal-50 dark:bg-[#06383B] border border-teal-200 dark:border-[#0B292D] text-[#16B83B] group-hover:bg-[#16B83B] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                             <TrackIcon className="w-5 h-5" />
                           </div>
                           <div className="min-w-0">
@@ -215,7 +215,7 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
                             </div>
                           </div>
                         </div>
-                        <ArrowRight className="w-4 h-4 text-zinc-400 group-hover:text-[#25A727] group-hover:translate-x-1 transition-all shrink-0" />
+                        <ArrowRight className="w-4 h-4 text-zinc-400 group-hover:text-[#16B83B] group-hover:translate-x-1 transition-all shrink-0" />
                       </motion.div>
                     );
                   })}

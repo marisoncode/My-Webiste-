@@ -92,7 +92,7 @@ export default function ProcessSection({ siteMode = 'studio' }) {
             className="text-4xl sm:text-5xl lg:text-6xl font-black text-zinc-950 dark:text-white tracking-tight leading-[1.12] font-display"
           >
             From First Idea <br />
-            <span className="text-[#19A12B]">
+            <span className="text-[#16B83B]">
               to Final Launch.
             </span>
           </motion.h2>
@@ -119,7 +119,7 @@ export default function ProcessSection({ siteMode = 'studio' }) {
                 {/* Flowing Curved Track + Animated Dot & Arrowhead (Desktop lg+) */}
                 {hasNext && (
                   <div className="hidden lg:flex items-center justify-center absolute -right-11 xl:-right-14 top-1/2 -translate-y-1/2 z-20 pointer-events-none">
-                    <svg width="56" height="32" viewBox="0 0 64 32" fill="none" className="xl:w-16 xl:h-8 text-[#25A727]">
+                    <svg width="56" height="32" viewBox="0 0 64 32" fill="none" className="xl:w-16 xl:h-8 text-[#16B83B]">
                       {/* Base Dashed Curved Flow Path */}
                       <path
                         d="M2 16 C 18 4, 34 28, 50 16"
@@ -132,14 +132,14 @@ export default function ProcessSection({ siteMode = 'studio' }) {
                       {/* Animated Flowing Surge Along the Curve */}
                       <path
                         d="M2 16 C 18 4, 34 28, 50 16"
-                        stroke="#19A12B"
+                        stroke="#16B83B"
                         strokeWidth="3"
                         strokeLinecap="round"
                         pathLength="100"
                         className="thunder-surge"
                       />
                       {/* Traveling Glowing Flow Dot */}
-                      <circle r="3.5" fill="#25A727">
+                      <circle r="3.5" fill="#16B83B">
                         <animateMotion
                           dur="1.6s"
                           repeatCount="indefinite"
@@ -149,14 +149,14 @@ export default function ProcessSection({ siteMode = 'studio' }) {
                       {/* Crisp Double-Chevron Arrowhead */}
                       <path
                         d="M47 10 L55 16 L47 22"
-                        stroke="#19A12B"
+                        stroke="#16B83B"
                         strokeWidth="3"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       />
                       <path
                         d="M53 11 L60 16 L53 21"
-                        stroke="#25A727"
+                        stroke="#16B83B"
                         strokeWidth="2.5"
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -168,7 +168,7 @@ export default function ProcessSection({ siteMode = 'studio' }) {
                 {/* Mobile / Tablet Flow Indicator Pill on Horizontal Pairs (01->02 and 03->04) */}
                 {(index === 0 || index === 2) && (
                   <div className="flex lg:hidden items-center justify-center absolute -right-4 sm:-right-7 top-1/2 -translate-y-1/2 z-20 pointer-events-none">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-[#25A727] text-white shadow-sm flex items-center justify-center border-2 border-white dark:border-zinc-950">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-[#16B83B] text-white shadow-sm flex items-center justify-center border-2 border-white dark:border-zinc-950">
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M5 12h14" />
                         <path d="m13 6 6 6-6 6" />

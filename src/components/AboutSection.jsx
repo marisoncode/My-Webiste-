@@ -45,12 +45,12 @@ export default function AboutSection({ siteMode = 'studio' }) {
               {isAcademy ? (
                 <>
                   Learn It. Build It. <br />
-                  <span className="text-[#19A12B]">Launch Your Skills.</span>
+                  <span className="text-[#16B83B]">Launch Your Skills.</span>
                 </>
               ) : (
                 <>
                   More Than Just Websites. <br />
-                  <span className="text-[#19A12B]">We Create Digital Experiences.</span>
+                  <span className="text-[#16B83B]">We Create Digital Experiences.</span>
                 </>
               )}
             </motion.h2>
@@ -81,7 +81,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
                   soundFx.playWaterSplash();
                   document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white font-black text-xs sm:text-sm uppercase tracking-wider shadow-xs transition-all group"
+                className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-brand-gradient hover:brightness-105 text-white font-black text-xs sm:text-sm uppercase tracking-wider shadow-xs transition-all group"
               >
                 <span>Know More</span>
                 <span className="text-teal-400 group-hover:text-white group-hover:translate-x-1 transition-transform">→</span>

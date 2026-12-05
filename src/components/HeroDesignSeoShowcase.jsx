@@ -292,7 +292,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                         #1 Rank Ready
                       </span>
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#07292B] dark:text-[#25A727] leading-snug">
+                    <div className="text-sm sm:text-base font-bold text-[#06383B] dark:text-[#16B83B] leading-snug">
                       Hello World Studio | Custom Web Design & SEO
                     </div>
                     <p className="text-xs text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium">

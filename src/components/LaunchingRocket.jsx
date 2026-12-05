@@ -12,7 +12,7 @@ export default function LaunchingRocket() {
       <motion.div
         animate={{ opacity: [0.4, 0.9, 0.4], scale: [0.9, 1.1, 0.9] }}
         transition={{ duration: 2.5, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute -top-4 right-6 w-3 h-3 rounded-full bg-cyan-300 shadow-[0_0_10px_#00d2ff]"
+        className="absolute -top-4 right-6 w-3 h-3 rounded-full bg-cyan-300 shadow-[0_0_10px_#8BE23F]"
       />
       <motion.div
         animate={{ opacity: [0.5, 1, 0.5], scale: [1, 1.2, 1] }}
@@ -22,7 +22,7 @@ export default function LaunchingRocket() {
       <motion.div
         animate={{ opacity: [0.3, 0.8, 0.3] }}
         transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-        className="absolute bottom-6 right-2 w-2.5 h-2.5 rounded-full bg-amber-300 shadow-[0_0_8px_#fde047]"
+        className="absolute bottom-6 right-2 w-2.5 h-2.5 rounded-full bg-amber-300 shadow-[0_0_8px_#8BE23F]"
       />
 
       {/* 3D Animated Rocket Body */}
@@ -46,24 +46,24 @@ export default function LaunchingRocket() {
             {/* Rocket Hull Gradient (Metallic Azure Blue to White) */}
             <linearGradient id="rocketBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stopColor="#ffffff" />
-              <stop offset="35%" stopColor="#e0f2fe" />
-              <stop offset="70%" stopColor="#38bdf8" />
-              <stop offset="100%" stopColor="#0284c7" />
+              <stop offset="35%" stopColor="#EAF7F0" />
+              <stop offset="70%" stopColor="#16B83B" />
+              <stop offset="100%" stopColor="#087B43" />
             </linearGradient>
 
             {/* Rocket Fin & Nose Gradient (Electric Cyan to Royal Blue) */}
             <linearGradient id="rocketAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#00d2ff" />
-              <stop offset="50%" stopColor="#0ea5e9" />
-              <stop offset="100%" stopColor="#0369a1" />
+              <stop offset="0%" stopColor="#8BE23F" />
+              <stop offset="50%" stopColor="#16B83B" />
+              <stop offset="100%" stopColor="#06383B" />
             </linearGradient>
 
             {/* Rocket Exhaust Flame Gradient */}
             <linearGradient id="flameGrad" x1="100%" y1="0%" x2="0%" y2="100%">
               <stop offset="0%" stopColor="#ffffff" />
-              <stop offset="25%" stopColor="#00d2ff" />
-              <stop offset="60%" stopColor="#f59e0b" />
-              <stop offset="100%" stopColor="#ef4444" />
+              <stop offset="25%" stopColor="#8BE23F" />
+              <stop offset="60%" stopColor="#8BE23F" />
+              <stop offset="100%" stopColor="#0B292D" />
             </linearGradient>
 
             {/* Flame Outer Glow */}
@@ -87,9 +87,9 @@ export default function LaunchingRocket() {
               fill="#ffffff"
             />
             {/* Fiery Smoke Puffs */}
-            <circle cx="50" cy="185" r="14" fill="#38bdf8" opacity="0.4" />
-            <circle cx="35" cy="205" r="18" fill="#00d2ff" opacity="0.3" />
-            <circle cx="18" cy="222" r="12" fill="#0284c7" opacity="0.25" />
+            <circle cx="50" cy="185" r="14" fill="#16B83B" opacity="0.4" />
+            <circle cx="35" cy="205" r="18" fill="#8BE23F" opacity="0.3" />
+            <circle cx="18" cy="222" r="12" fill="#087B43" opacity="0.25" />
           </g>
 
           {/* Left Wing / Fin */}
@@ -107,7 +107,7 @@ export default function LaunchingRocket() {
           {/* Center Fin Spine */}
           <path
             d="M105 125 L125 105 L115 135 Z"
-            fill="#0369a1"
+            fill="#06383B"
             opacity="0.8"
           />
 
@@ -128,15 +128,15 @@ export default function LaunchingRocket() {
           />
 
           {/* Circular Cockpit Porthole Window */}
-          <circle cx="155" cy="75" r="13" fill="#03102b" stroke="#ffffff" strokeWidth="2.5" />
-          <circle cx="155" cy="75" r="9.5" fill="#00d2ff" />
+          <circle cx="155" cy="75" r="13" fill="#06383B" stroke="#ffffff" strokeWidth="2.5" />
+          <circle cx="155" cy="75" r="9.5" fill="#8BE23F" />
           {/* Glass reflection glint */}
           <path d="M150 71 Q154 68 158 71" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" fill="none" />
 
           {/* Rocket Stripe Accent */}
           <path
             d="M125 115 C132 108 142 98 150 90"
-            stroke="#0ea5e9"
+            stroke="#16B83B"
             strokeWidth="3.5"
             strokeLinecap="round"
           />
@@ -144,7 +144,7 @@ export default function LaunchingRocket() {
           {/* Rocket Thruster Nozzle Base */}
           <path
             d="M98 138 L92 144 L104 146 L108 140 Z"
-            fill="#0c2b5e"
+            fill="#06383B"
           />
         </svg>
       </motion.div>

@@ -2,15 +2,40 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --brand-teal: #06383B;
+  --brand-green: #16B83B;
+  --brand-lime: #8BE23F;
+  --brand-white: #FFFFFF;
+  --brand-mint: #EAF7F0;
+  --brand-text: #0B292D;
+  --brand-muted: #52686A;
+  --brand-border: #CDE8D7;
+  --brand-gradient: linear-gradient(110deg, #06383B 0%, #087B43 55%, #16B83B 100%);
+  --brand-highlight-gradient: linear-gradient(110deg, #16B83B 0%, #8BE23F 100%);
+  --brand-light-gradient: linear-gradient(110deg, #FFFFFF 0%, #EAF7F0 100%);
+  --brand-dark-gradient: linear-gradient(135deg, #06383B 0%, #0B292D 100%);
+}
+
 @layer base {
   html {
     color-scheme: light;
     font-family: 'Poppins', system-ui, sans-serif;
   }
 
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--brand-white);
+    color: var(--brand-text);
+  }
+
   section[id] {
     scroll-margin-top: 5.5rem;
   }
+
   @media (min-width: 640px) {
     section[id] {
       scroll-margin-top: 6.5rem;
@@ -21,116 +46,119 @@
     font-family: 'Montserrat', 'Poppins', sans-serif;
   }
 
-  /* Custom smooth scrollbar */
+  :focus-visible {
+    outline: 2px solid var(--brand-green);
+    outline-offset: 3px;
+  }
+
   ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
+
   ::-webkit-scrollbar-track {
-    background: #f4f4f5;
+    background: var(--brand-mint);
   }
-  .dark ::-webkit-scrollbar-track {
-    background: #18181b;
-  }
+
   ::-webkit-scrollbar-thumb {
-    background: #d4d4d8;
+    background: var(--brand-border);
     border-radius: 9999px;
   }
-  .dark ::-webkit-scrollbar-thumb {
-    background: #3f3f46;
-  }
+
   ::-webkit-scrollbar-thumb:hover {
-    background: #25A727;
+    background: var(--brand-green);
   }
 }
 
-/* ==========================================================================
-   CLEAN CRISP MODERN STUDIO STYLES (NO DARK BLUES, NO BUTTON GRADIENTS)
-   ========================================================================== */
-
-/* Clean Card Surface */
 .clean-card {
-  background: #ffffff;
-  border: 1px solid #e4e4e7;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  background: var(--brand-white);
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 8px 28px rgba(6, 56, 59, 0.06);
 }
 
 .clean-card-hover {
-  transition: all 0.25s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
+
 .clean-card-hover:hover {
-  border-color: #25A727;
+  border-color: var(--brand-green);
+  box-shadow: 0 16px 36px rgba(6, 56, 59, 0.12);
   transform: translateY(-3px);
 }
 
-/* Clean Button */
 .clean-btn {
-  background: #ffffff;
-  border: 1px solid #e4e4e7;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  background: var(--brand-white);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-teal);
+  box-shadow: 0 1px 2px rgba(6, 56, 59, 0.05);
   transition: all 0.2s ease;
 }
+
 .clean-btn:hover {
-  border-color: #0d9488;
-  background: #f4f4f5;
+  border-color: var(--brand-green);
+  background: var(--brand-mint);
   transform: translateY(-1px);
 }
 
-/* Clean Primary Button (Solid Teal, No Gradient) */
 .clean-btn-primary {
-  background: #25A727;
-  border: 1px solid #07292B;
-  color: #ffffff;
-  box-shadow: 0 1px 3px rgba(37, 167, 39, 0.25);
-  transition: all 0.2s ease;
+  background: var(--brand-highlight-gradient);
+  border: 1px solid var(--brand-green);
+  color: var(--brand-white);
+  box-shadow: 0 8px 20px rgba(22, 184, 59, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
 .clean-btn-primary:hover {
-  background: #07292B;
-  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(22, 184, 59, 0.3);
+  transform: translateY(-2px);
 }
 
-/* Clean Inset Well / Pill */
 .clean-pill {
-  background: #f0fdfa;
-  border: 1px solid #99f6e4;
+  background: var(--brand-mint);
+  border: 1px solid var(--brand-border);
 }
 
-/* Clean Dark Card Surface (Neutral Charcoal, No Dark Blue) */
 .clean-dark-card {
-  background: #18181b;
-  border: 1px solid #27272a;
+  background: var(--brand-dark-gradient);
+  border: 1px solid rgba(205, 232, 215, 0.18);
   box-shadow: none;
 }
+
 .clean-dark-card:hover {
-  border-color: #0d9488;
+  border-color: var(--brand-lime);
   transform: translateY(-3px);
 }
 
-/* Glass panel */
 .glass-panel {
   background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid #e4e4e7;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 8px 28px rgba(6, 56, 59, 0.06);
 }
 
 .text-gradient-brand {
-  color: #18181b;
+  background: var(--brand-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
 .text-gradient-accent {
-  color: #0d9488;
+  background: var(--brand-highlight-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
 .text-gradient-gold {
-  color: #b45309;
+  color: var(--brand-lime);
 }
 
-/* Corner-to-Corner Running Hover Border (Solid Teal, No Gradients) */
 .run-border-card {
   position: relative;
 }
+
 .run-border-svg {
   position: absolute;
   inset: 0;
@@ -140,37 +168,49 @@
   opacity: 0;
   transition: opacity 0.2s ease;
 }
+
 .run-border-card:hover .run-border-svg {
   opacity: 1;
 }
+
 .run-border-rect {
   fill: none;
-  stroke: #25A727;
+  stroke: var(--brand-green);
   stroke-width: 2.5;
   stroke-linecap: round;
   stroke-dasharray: 28 72;
   stroke-dashoffset: 0;
 }
-.dark .run-border-rect {
-  stroke: #3ec740;
-}
+
 .run-border-card:hover .run-border-rect {
   animation: runBorderLoop 1.5s linear infinite;
 }
+
 @keyframes runBorderLoop {
   to {
     stroke-dashoffset: -100;
   }
 }
 
-/* Storm Thunder Flow Connector Surge */
 .thunder-surge {
   stroke-dasharray: 18 82;
   stroke-dashoffset: 100;
   animation: thunderSurge 1.2s linear infinite;
 }
+
 @keyframes thunderSurge {
   to {
     stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

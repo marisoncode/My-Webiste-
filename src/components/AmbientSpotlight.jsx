@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion, useSpring, useMotionValue } from 'framer-motion';
 
-export default function AmbientSpotlight({ glowColor = "rgba(99, 102, 241, 0.08)" }) {
+export default function AmbientSpotlight({ glowColor = "rgba(22, 184, 59, 0.08)" }) {
   const mouseX = useMotionValue(-500);
   const mouseY = useMotionValue(-500);
 

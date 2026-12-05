@@ -34,7 +34,7 @@ export default function CosmicTechCarousel() {
       icon: Sun,
       color: 'from-amber-500 via-orange-500 to-yellow-300',
       badgeBg: 'bg-amber-100 border-amber-300 text-amber-900',
-      glow: 'rgba(245, 158, 11, 0.25)',
+      glow: 'rgba(139, 226, 63, 0.25)',
       description: 'Golden corona flare with burning solar prominence and intense high-contrast depth.'
     },
     {

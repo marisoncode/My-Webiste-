@@ -123,11 +123,11 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-[#fafaf9] dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 flex flex-col font-sans selection:bg-teal-600 selection:text-white relative transition-colors duration-300">
+    <div className="min-h-screen bg-[#FFFFFF] dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 flex flex-col font-sans selection:bg-teal-600 selection:text-white relative transition-colors duration-300">
       {/* Top Scroll Progress Bar */}
       <div className="fixed top-0 left-0 right-0 h-[3px] z-50 pointer-events-none bg-transparent">
         <div
-          className="h-full bg-teal-600 transition-[width] duration-100 ease-out"
+          className="h-full bg-brand-gradient transition-[width] duration-100 ease-out"
           style={{ width: `${scrollTopPct}%` }}
         />
       </div>
@@ -240,8 +240,8 @@ export default function App() {
       {/* Floating Circular WhatsApp Logo Button with Hover Pop-up (Bottom-Right) */}
       <aside className="fixed bottom-6 right-6 z-40 group flex items-center gap-3">
         {/* Animated Hover Pop-up Pill */}
-        <div className="pointer-events-none opacity-0 translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 px-4 py-2.5 rounded-full bg-[#07292B] text-white shadow-xl border border-[#25A727]/40 flex items-center gap-2 whitespace-nowrap">
-          <span className="w-2 h-2 rounded-full bg-[#25A727] animate-ping" />
+        <div className="pointer-events-none opacity-0 translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 px-4 py-2.5 rounded-full bg-[#06383B] text-white shadow-xl border border-[#16B83B]/40 flex items-center gap-2 whitespace-nowrap">
+          <span className="w-2 h-2 rounded-full bg-[#16B83B] animate-ping" />
           <span className="text-xs font-bold tracking-wide">Chat on WhatsApp • +91 73054 31802</span>
         </div>
 
@@ -251,9 +251,9 @@ export default function App() {
           rel="noopener noreferrer"
           onClick={() => soundFx.playPop()}
           aria-label="Chat on WhatsApp (+91 73054 31802)"
-          className="relative w-14 h-14 rounded-full bg-[#25A727] hover:bg-[#19A12B] text-white shadow-lg border border-white/20 flex items-center justify-center transition-all duration-300 group-hover:scale-110 active:scale-95"
+          className="relative w-14 h-14 rounded-full bg-brand-highlight hover:brightness-105 text-white shadow-lg border border-white/20 flex items-center justify-center transition-all duration-300 group-hover:scale-110 active:scale-95"
         >
-          <span className="absolute inset-0 rounded-full bg-[#25A727] opacity-40 group-hover:animate-ping pointer-events-none" />
+          <span className="absolute inset-0 rounded-full bg-[#16B83B] opacity-40 group-hover:animate-ping pointer-events-none" />
           <svg
             viewBox="0 0 32 32"
             fill="currentColor"

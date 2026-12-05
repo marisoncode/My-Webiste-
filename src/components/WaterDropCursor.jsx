@@ -174,7 +174,7 @@ export default function WaterDropCursor() {
             width: ripple.size,
             height: ripple.size
           }}
-          className="absolute rounded-full border-cyan-400 bg-cyan-400/10 shadow-[0_0_20px_rgba(0,210,255,0.5)]"
+          className="absolute rounded-full border-cyan-400 bg-cyan-400/10 shadow-[0_0_20px_rgba(139, 226, 63,0.5)]"
         />
       ))}
 
@@ -199,10 +199,10 @@ export default function WaterDropCursor() {
           className="absolute rounded-full"
         >
           <div 
-            className="w-full h-full rounded-full border border-cyan-200/90 shadow-[0_2px_8px_rgba(0,210,255,0.7)] relative overflow-hidden"
+            className="w-full h-full rounded-full border border-cyan-200/90 shadow-[0_2px_8px_rgba(139, 226, 63,0.7)] relative overflow-hidden"
             style={{
-              background: 'radial-gradient(circle at 35% 30%, #ffffff 0%, #67e8f9 50%, #00d2ff 90%, #0284c7 100%)',
-              boxShadow: '0 2px 6px rgba(0,210,255,0.6), inset 0 1px 2px rgba(255,255,255,0.9)'
+              background: 'radial-gradient(circle at 35% 30%, #ffffff 0%, #8BE23F 50%, #8BE23F 90%, #087B43 100%)',
+              boxShadow: '0 2px 6px rgba(139, 226, 63,0.6), inset 0 1px 2px rgba(255,255,255,0.9)'
             }}
           >
             <div className="absolute top-0.5 left-0.5 w-1 h-0.5 rounded-full bg-white/95" />
@@ -247,8 +247,8 @@ export default function WaterDropCursor() {
           </div>
 
           {/* High-Contrast Perfectly Readable Word Badge Below (Faces Forward, Never Inwards!) */}
-          <div className="px-3.5 py-1.5 rounded-full bg-[#03102b]/95 text-white border-2 border-cyan-400/70 text-xs font-black tracking-wide shadow-xl whitespace-nowrap flex items-center gap-1.5 backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#00d2ff]" />
+          <div className="px-3.5 py-1.5 rounded-full bg-[#06383B]/95 text-white border-2 border-cyan-400/70 text-xs font-black tracking-wide shadow-xl whitespace-nowrap flex items-center gap-1.5 backdrop-blur-md">
+            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#8BE23F]" />
             <span className="text-cyan-200">{item.label}</span>
           </div>
         </motion.div>
@@ -284,8 +284,8 @@ export default function WaterDropCursor() {
             isClicking ? 'scale-75' : 'scale-100'
           }`}
           style={{
-            background: 'radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.98) 0%, rgba(165, 243, 252, 0.75) 40%, rgba(0, 210, 255, 0.45) 80%, rgba(2, 132, 199, 0.65) 100%)',
-            boxShadow: 'inset 0 1.5px 3px rgba(255, 255, 255, 0.95), inset 0 -2px 4px rgba(0, 210, 255, 0.5), 0 4px 12px rgba(0, 210, 255, 0.35)'
+            background: 'radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.98) 0%, rgba(205, 232, 215, 0.75) 40%, rgba(139, 226, 63, 0.45) 80%, rgba(2, 132, 199, 0.65) 100%)',
+            boxShadow: 'inset 0 1.5px 3px rgba(255, 255, 255, 0.95), inset 0 -2px 4px rgba(139, 226, 63, 0.5), 0 4px 12px rgba(139, 226, 63, 0.35)'
           }}
         >
           {/* Specular Droplet Sun Glint */}

@@ -77,10 +77,10 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
               className="h-9 sm:h-11 w-auto rounded-xl object-contain bg-white p-0.5 border border-zinc-200 dark:border-zinc-700 shrink-0"
             />
             <div className="flex flex-col text-left leading-tight">
-              <span className="text-xs sm:text-sm font-black tracking-tight font-display text-[#07292B] dark:text-white group-hover:text-[#19A12B] transition-colors">
+              <span className="text-xs sm:text-sm font-black tracking-tight font-display text-[#06383B] dark:text-white group-hover:text-[#16B83B] transition-colors">
                 Hello World Studio
               </span>
-              <span className="text-[9px] sm:text-[10px] font-bold text-[#19A12B] tracking-wide">
+              <span className="text-[9px] sm:text-[10px] font-bold text-[#16B83B] tracking-wide">
                 Learn it. Build it. Launch it.
               </span>
             </div>
@@ -101,7 +101,7 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                   onMouseEnter={() => setHoveredLink(link.name)}
                   className={`relative px-3.5 py-1.5 text-xs uppercase tracking-wider font-bold transition-colors z-10 whitespace-nowrap ${
                     isActive
-                      ? 'text-[#19A12B]'
+                      ? 'text-[#16B83B]'
                       : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
                   }`}
                 >
@@ -124,11 +124,11 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
               <button
                 type="button"
                 onClick={onToggleDark}
-                className="p-2 rounded-full bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-200 hover:border-[#25A727] transition-colors"
+                className="p-2 rounded-full bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-200 hover:border-[#16B83B] transition-colors"
                 title={darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
                 aria-label={darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
               >
-                {darkMode ? <Sun className="w-4 h-4 text-[#25A727]" /> : <Moon className="w-4 h-4" />}
+                {darkMode ? <Sun className="w-4 h-4 text-[#16B83B]" /> : <Moon className="w-4 h-4" />}
               </button>
             )}
 
@@ -141,16 +141,16 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }
               }}
-              className="hidden sm:flex px-4 py-2 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white font-bold text-xs uppercase tracking-wider shadow-xs items-center gap-1.5 transition-all duration-200 group"
+              className="hidden sm:flex px-4 py-2 rounded-full bg-brand-gradient text-white font-bold text-xs uppercase tracking-wider shadow-sm shadow-[#16B83B]/20 items-center gap-1.5 transition-all duration-200 hover:-translate-y-0.5 group"
             >
               <span>Let's Talk</span>
-              <span className="text-[#25A727] group-hover:text-white group-hover:translate-x-0.5 transition-transform">→</span>
+              <span className="text-[#16B83B] group-hover:text-white group-hover:translate-x-0.5 transition-transform">→</span>
             </button>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              className="lg:hidden p-2 rounded-full bg-[#07292B] text-white hover:bg-[#25A727] transition-colors focus:outline-none"
+              className="lg:hidden p-2 rounded-full bg-[#06383B] text-white hover:bg-[#16B83B] transition-colors focus:outline-none"
               aria-label="Open navigation menu"
             >
               <Menu className="w-4 h-4" />
@@ -185,14 +185,14 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                       alt="Hello World Studio"
                       className="h-9 w-auto rounded-lg bg-white p-0.5 border border-zinc-200"
                     />
-                    <span className="text-sm font-black text-[#07292B] dark:text-white font-display">
+                    <span className="text-sm font-black text-[#06383B] dark:text-white font-display">
                       Hello World Studio
                     </span>
                   </div>
                   <button
                     type="button"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-2 rounded-full bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-[#25A727] hover:text-white transition-colors"
+                    className="p-2 rounded-full bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-[#16B83B] hover:text-white transition-colors"
                     aria-label="Close menu"
                   >
                     <X className="w-4 h-4" />
@@ -205,13 +205,13 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                       key={link.name}
                       href={link.href}
                       onClick={(e) => handleLinkClick(e, link)}
-                      className="flex items-center justify-between px-4 py-3.5 rounded-2xl text-sm font-bold text-zinc-800 dark:text-zinc-200 hover:bg-[#eefbee] dark:hover:bg-[#07292B] hover:text-[#07292B] dark:hover:text-white transition-colors group"
+                      className="flex items-center justify-between px-4 py-3.5 rounded-2xl text-sm font-bold text-zinc-800 dark:text-zinc-200 hover:bg-[#EAF7F0] dark:hover:bg-[#06383B] hover:text-[#06383B] dark:hover:text-white transition-colors group"
                     >
                       <span className="flex items-center gap-3">
-                        <span className="text-xs font-mono font-black text-[#25A727]">0{idx + 1}</span>
+                        <span className="text-xs font-mono font-black text-[#16B83B]">0{idx + 1}</span>
                         <span>{link.name}</span>
                       </span>
-                      <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#25A727] transition-colors" />
+                      <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#16B83B] transition-colors" />
                     </a>
                   ))}
                 </nav>
@@ -221,7 +221,7 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                 <a
                   href="#contact"
                   onClick={(e) => handleLinkClick(e, { section: '#contact', href: '#contact' })}
-                  className="w-full py-3.5 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white font-black text-center text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
+                  className="w-full py-3.5 rounded-full bg-brand-gradient hover:brightness-105 text-white font-black text-center text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
                 >
                   <span>Let's Build Together</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -230,9 +230,9 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
                   href="https://wa.me/917305431802?text=Hi%20Hello%20World%20Studio!%20I'm%20interested%20in%20a%20website%20project."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#0d4a4c] text-[#07292B] dark:text-white font-bold text-center text-xs flex items-center justify-center gap-2"
+                  className="w-full py-3 rounded-full bg-teal-50 dark:bg-[#06383B] border border-teal-200 dark:border-[#0B292D] text-[#06383B] dark:text-white font-bold text-center text-xs flex items-center justify-center gap-2"
                 >
-                  <MessageCircle className="w-4 h-4 text-[#25A727]" />
+                  <MessageCircle className="w-4 h-4 text-[#16B83B]" />
                   <span>Chat on WhatsApp</span>
                 </a>
               </div>

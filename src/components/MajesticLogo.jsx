@@ -71,26 +71,26 @@ export default function MajesticLogo({
       <div className={`relative ${containerHeights[size]} w-auto aspect-[120/100] shrink-0 flex items-center justify-center`}>
         <svg
           viewBox="0 0 120 100"
-          className="w-full h-full filter drop-shadow-[0_2px_10px_rgba(0,210,255,0.45)]"
+          className="w-full h-full filter drop-shadow-[0_2px_10px_rgba(139, 226, 63,0.45)]"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
           <defs>
             <linearGradient id="mGrad" x1="15%" y1="0%" x2="85%" y2="100%">
-              <stop offset="0%" stopColor="#00d2ff" />
-              <stop offset="50%" stopColor="#0ea5e9" />
-              <stop offset="100%" stopColor="#0284c7" />
+              <stop offset="0%" stopColor="#8BE23F" />
+              <stop offset="50%" stopColor="#16B83B" />
+              <stop offset="100%" stopColor="#087B43" />
             </linearGradient>
 
             <linearGradient id="jGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#0284c7" />
-              <stop offset="45%" stopColor="#2563eb" />
-              <stop offset="100%" stopColor="#4f46e5" />
+              <stop offset="0%" stopColor="#087B43" />
+              <stop offset="45%" stopColor="#16B83B" />
+              <stop offset="100%" stopColor="#16B83B" />
             </linearGradient>
 
             <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#00d2ff" stopOpacity="0.9" />
-              <stop offset="60%" stopColor="#38bdf8" stopOpacity="1" />
+              <stop offset="0%" stopColor="#8BE23F" stopOpacity="0.9" />
+              <stop offset="60%" stopColor="#16B83B" stopOpacity="1" />
               <stop offset="90%" stopColor="#ffffff" stopOpacity="1" />
               <stop offset="100%" stopColor="#ffffff" stopOpacity="1" />
             </linearGradient>

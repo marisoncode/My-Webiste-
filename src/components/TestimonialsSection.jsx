@@ -21,7 +21,7 @@ export default function TestimonialsSection({ siteMode = 'studio' }) {
             viewport={{ once: true }}
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-teal-800 dark:text-teal-300 text-xs font-bold uppercase tracking-wider mb-4 shadow-xs"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#25A727]" />
+            <Sparkles className="w-3.5 h-3.5 text-[#16B83B]" />
             Client Reviews
           </motion.div>
 
@@ -33,7 +33,7 @@ export default function TestimonialsSection({ siteMode = 'studio' }) {
             className="text-3xl sm:text-4xl md:text-5xl font-black text-zinc-950 dark:text-white tracking-tight leading-[1.15] font-display"
           >
             Trusted by Businesses. <br />
-            <span className="text-[#19A12B]">
+            <span className="text-[#16B83B]">
               Built for Real Growth.
             </span>
           </motion.h2>
@@ -47,7 +47,7 @@ export default function TestimonialsSection({ siteMode = 'studio' }) {
           >
             {isAcademy
               ? 'Verified feedback from students learning Frontend, Python, React, MERN Stack, and Generative AI online.'
-              : <>Verified feedback from business owners who launched their websites, SEO, and Google Business Profiles with <span className="font-bold text-[#07292B] dark:text-[#25A727]">helloworldstudio.in</span>.</>}
+              : <>Verified feedback from business owners who launched their websites, SEO, and Google Business Profiles with <span className="font-bold text-[#06383B] dark:text-[#16B83B]">helloworldstudio.in</span>.</>}
           </motion.p>
         </div>
 
@@ -70,10 +70,10 @@ export default function TestimonialsSection({ siteMode = 'studio' }) {
                 <div className="flex items-center justify-between gap-2 mb-4 relative z-10">
                   <div className="flex items-center gap-0.5">
                     {[...Array(item.rating)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-[#25A727] text-[#25A727]" />
+                      <Star key={i} className="w-4 h-4 fill-[#16B83B] text-[#16B83B]" />
                     ))}
                   </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] text-[#07292B] dark:text-[#25A727] border border-teal-200 dark:border-[#0d4a4c]">
+                  <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#06383B] text-[#06383B] dark:text-[#16B83B] border border-teal-200 dark:border-[#0B292D]">
                     5.0 Verified
                   </span>
                 </div>
@@ -94,15 +94,15 @@ export default function TestimonialsSection({ siteMode = 'studio' }) {
                 <img
                   src={item.avatar}
                   alt={item.name}
-                  className="w-11 h-11 rounded-full object-cover border-2 border-[#25A727] shrink-0"
+                  className="w-11 h-11 rounded-full object-cover border-2 border-[#16B83B] shrink-0"
                 />
                 <div className="min-w-0">
                   <div className="text-sm font-bold text-zinc-950 dark:text-white flex items-center gap-1.5 font-display truncate">
                     <span className="truncate">{item.name}</span>
-                    <CheckCircle className="w-3.5 h-3.5 text-[#25A727] shrink-0" />
+                    <CheckCircle className="w-3.5 h-3.5 text-[#16B83B] shrink-0" />
                   </div>
                   <div className="text-[11px] text-zinc-500 dark:text-zinc-400 truncate">
-                    {item.role} • <span className="font-bold text-[#07292B] dark:text-[#25A727]">{item.company}</span>
+                    {item.role} • <span className="font-bold text-[#06383B] dark:text-[#16B83B]">{item.company}</span>
                   </div>
                 </div>
               </div>

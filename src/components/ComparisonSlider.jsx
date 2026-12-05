@@ -131,7 +131,7 @@ export default function ComparisonSlider() {
 
           {/* LEFT SIDE: Generic Template (Clipped Layer) */}
           <div
-            className="absolute inset-y-0 left-0 overflow-hidden bg-[#f1f3f7] p-6 sm:p-10 flex flex-col justify-between border-r-2 border-rose-500 shadow-2xl"
+            className="absolute inset-y-0 left-0 overflow-hidden bg-[#EAF7F0] p-6 sm:p-10 flex flex-col justify-between border-r-2 border-rose-500 shadow-2xl"
             style={{ width: `${sliderPosition}%` }}
           >
             <div className="min-w-[320px] sm:min-w-[500px]">
@@ -178,7 +178,7 @@ export default function ComparisonSlider() {
 
           {/* Draggable Divider Handle */}
           <div
-            className="absolute top-0 bottom-0 w-1 bg-gradient-to-b from-indigo-600 via-cyan-500 to-indigo-600 cursor-ew-resize z-30 shadow-[0_0_12px_rgba(99,102,241,0.5)]"
+            className="absolute top-0 bottom-0 w-1 bg-gradient-to-b from-indigo-600 via-cyan-500 to-indigo-600 cursor-ew-resize z-30 shadow-[0_0_12px_rgba(22, 184, 59,0.5)]"
             style={{ left: `${sliderPosition}%` }}
           >
             <div className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white text-indigo-700 flex items-center justify-center shadow-xl border-2 border-indigo-600 transition-transform hover:scale-110 active:scale-95">

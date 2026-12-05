@@ -13,7 +13,7 @@ export default function FaqSection({ onBackHome, onContact }) {
   };
 
   return (
-    <section id="faq" className="pt-32 pb-24 md:pt-36 md:pb-32 min-h-[82vh] relative bg-[#fafaf9] dark:bg-zinc-950 overflow-hidden transition-colors duration-300">
+    <section id="faq" className="pt-32 pb-24 md:pt-36 md:pb-32 min-h-[82vh] relative bg-[#FFFFFF] dark:bg-zinc-950 overflow-hidden transition-colors duration-300">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {onBackHome && (
           <div className="mb-8">
@@ -50,7 +50,7 @@ export default function FaqSection({ onBackHome, onContact }) {
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-zinc-950 tracking-tight font-display"
           >
             Everything You Need to Know <br />
-            <span className="text-[#19A12B]">Before Starting Your Project</span>
+            <span className="text-[#16B83B]">Before Starting Your Project</span>
           </motion.h2>
 
           <motion.p

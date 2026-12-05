@@ -79,21 +79,21 @@ export default function CyberWhaleHero() {
       >
         <svg
           viewBox="0 0 900 260"
-          className="w-full h-full object-cover filter drop-shadow-[0_0_30px_rgba(0,210,255,0.45)]"
+          className="w-full h-full object-cover filter drop-shadow-[0_0_30px_rgba(139, 226, 63,0.45)]"
           preserveAspectRatio="xMidYMax meet"
         >
           <defs>
             <linearGradient id="cityHorizonSky" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.85" />
-              <stop offset="45%" stopColor="#0ea5e9" stopOpacity="0.6" />
-              <stop offset="85%" stopColor="#0369a1" stopOpacity="0.35" />
-              <stop offset="100%" stopColor="#0284c7" stopOpacity="0.05" />
+              <stop offset="0%" stopColor="#16B83B" stopOpacity="0.85" />
+              <stop offset="45%" stopColor="#16B83B" stopOpacity="0.6" />
+              <stop offset="85%" stopColor="#06383B" stopOpacity="0.35" />
+              <stop offset="100%" stopColor="#087B43" stopOpacity="0.05" />
             </linearGradient>
             <linearGradient id="crystalSpireGrad" x1="0%" y1="0%" x2="0%" y2="100%">
               <stop offset="0%" stopColor="#ffffff" stopOpacity="1" />
-              <stop offset="25%" stopColor="#67e8f9" stopOpacity="0.9" />
-              <stop offset="65%" stopColor="#0ea5e9" stopOpacity="0.65" />
-              <stop offset="100%" stopColor="#03457a" stopOpacity="0.2" />
+              <stop offset="25%" stopColor="#8BE23F" stopOpacity="0.9" />
+              <stop offset="65%" stopColor="#16B83B" stopOpacity="0.65" />
+              <stop offset="100%" stopColor="#087B43" stopOpacity="0.2" />
             </linearGradient>
             <filter id="cityNeonGlow" x="-20%" y="-20%" width="140%" height="140%">
               <feGaussianBlur stdDeviation="3.5" result="blur" />
@@ -116,10 +116,10 @@ export default function CyberWhaleHero() {
           <polygon points="775,260 786,110 790,75 794,110 805,260" fill="url(#crystalSpireGrad)" />
 
           {/* Angular Metropolis Blocks */}
-          <rect x="600" y="140" width="45" height="120" rx="4" fill="#0284c7" opacity="0.45" />
-          <rect x="670" y="115" width="55" height="145" rx="6" fill="#0ea5e9" opacity="0.5" />
-          <rect x="740" y="150" width="50" height="110" rx="4" fill="#38bdf8" opacity="0.4" />
-          <rect x="520" y="165" width="55" height="95" rx="5" fill="#0369a1" opacity="0.35" />
+          <rect x="600" y="140" width="45" height="120" rx="4" fill="#087B43" opacity="0.45" />
+          <rect x="670" y="115" width="55" height="145" rx="6" fill="#16B83B" opacity="0.5" />
+          <rect x="740" y="150" width="50" height="110" rx="4" fill="#16B83B" opacity="0.4" />
+          <rect x="520" y="165" width="55" height="95" rx="5" fill="#06383B" opacity="0.35" />
 
           {/* Glowing Windows Matrix Grid Lines */}
           <g stroke="#ffffff" strokeWidth="1.2" opacity="0.8" strokeDasharray="3 4">
@@ -145,7 +145,7 @@ export default function CyberWhaleHero() {
       </motion.div>
 
       {/* Bioluminescent Oceanic Horizon Water Rim */}
-      <div className="absolute inset-x-0 bottom-2 sm:bottom-4 h-1.5 bg-gradient-to-r from-transparent via-[#00d2ff] to-cyan-300 opacity-90 blur-[2px] z-10" />
+      <div className="absolute inset-x-0 bottom-2 sm:bottom-4 h-1.5 bg-gradient-to-r from-transparent via-[#8BE23F] to-cyan-300 opacity-90 blur-[2px] z-10" />
 
       {/* ------------------------------------------------------------- */}
       {/* LAYER 2 (MIDGROUND): 3D HOLOGRAPHIC CYAN NEON ENERGY RINGS */}
@@ -166,17 +166,17 @@ export default function CyberWhaleHero() {
       >
         {/* Ring 1: Primary Electric Cyan Orbiting Ring */}
         <div
-          className="absolute inset-0 rounded-[50%] border-[3px] sm:border-[4px] border-[#00d2ff]"
+          className="absolute inset-0 rounded-[50%] border-[3px] sm:border-[4px] border-[#8BE23F]"
           style={{
             transform: 'rotate(-24deg) rotateX(64deg)',
-            boxShadow: '0 0 40px rgba(0, 210, 255, 0.75), inset 0 0 30px rgba(0, 210, 255, 0.55)',
-            filter: 'drop-shadow(0 0 20px #00d2ff)'
+            boxShadow: '0 0 40px rgba(139, 226, 63, 0.75), inset 0 0 30px rgba(139, 226, 63, 0.55)',
+            filter: 'drop-shadow(0 0 20px #8BE23F)'
           }}
         />
 
         {/* Ring 2: Secondary Brilliant Celestial Orbit */}
         <div
-          className="absolute inset-8 sm:inset-10 rounded-[50%] border-2 sm:border-[2.5px] border-[#7dd3fc]"
+          className="absolute inset-8 sm:inset-10 rounded-[50%] border-2 sm:border-[2.5px] border-[#8BE23F]"
           style={{
             transform: 'rotate(-20deg) rotateX(62deg)',
             boxShadow: '0 0 28px rgba(125, 211, 252, 0.8), inset 0 0 18px rgba(125, 211, 252, 0.6)'
@@ -224,33 +224,33 @@ export default function CyberWhaleHero() {
             <defs>
               {/* Deep Oceanic Midnight-to-Azure Back Gradient */}
               <linearGradient id="whaleBackGrad" x1="0%" y1="0%" x2="100%" y2="85%">
-                <stop offset="0%" stopColor="#021438" />
-                <stop offset="22%" stopColor="#082963" />
-                <stop offset="50%" stopColor="#0284c7" />
-                <stop offset="82%" stopColor="#00d2ff" />
-                <stop offset="100%" stopColor="#38bdf8" />
+                <stop offset="0%" stopColor="#06383B" />
+                <stop offset="22%" stopColor="#06383B" />
+                <stop offset="50%" stopColor="#087B43" />
+                <stop offset="82%" stopColor="#8BE23F" />
+                <stop offset="100%" stopColor="#16B83B" />
               </linearGradient>
 
               {/* Pearlescent Luminous White-Cyan Belly Gradient */}
               <linearGradient id="whaleBellyGrad" x1="0%" y1="100%" x2="100%" y2="0%">
                 <stop offset="0%" stopColor="#ffffff" />
-                <stop offset="30%" stopColor="#e0f2fe" />
-                <stop offset="65%" stopColor="#7dd3fc" />
-                <stop offset="100%" stopColor="#0284c7" />
+                <stop offset="30%" stopColor="#EAF7F0" />
+                <stop offset="65%" stopColor="#8BE23F" />
+                <stop offset="100%" stopColor="#087B43" />
               </linearGradient>
 
               {/* Wing Fin Gradient */}
               <linearGradient id="finGrad" x1="0%" y1="0%" x2="80%" y2="100%">
-                <stop offset="0%" stopColor="#0ea5e9" />
-                <stop offset="55%" stopColor="#00d2ff" />
-                <stop offset="100%" stopColor="#bae6fd" />
+                <stop offset="0%" stopColor="#16B83B" />
+                <stop offset="55%" stopColor="#8BE23F" />
+                <stop offset="100%" stopColor="#CDE8D7" />
               </linearGradient>
 
               {/* Specular Ridge Highlight Gradient */}
               <linearGradient id="crestGlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#00d2ff" stopOpacity="0.4" />
+                <stop offset="0%" stopColor="#8BE23F" stopOpacity="0.4" />
                 <stop offset="50%" stopColor="#ffffff" stopOpacity="0.95" />
-                <stop offset="100%" stopColor="#00d2ff" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#8BE23F" stopOpacity="0.6" />
               </linearGradient>
 
               {/* Cyber Neon Glow Filter */}
@@ -263,7 +263,7 @@ export default function CyberWhaleHero() {
             {/* Far Side Tail Fluke (Deep in distance) */}
             <path
               d="M140 270 C120 250 80 220 55 210 C72 235 90 265 105 285 C115 278 130 274 140 270 Z"
-              fill="#061a40"
+              fill="#06383B"
               opacity="0.8"
             />
 
@@ -301,7 +301,7 @@ export default function CyberWhaleHero() {
             {/* Dorsal Fin Ridge */}
             <path
               d="M260 180 C282 158 315 148 305 175 C295 185 278 185 260 180 Z"
-              fill="#00d2ff"
+              fill="#8BE23F"
               filter="url(#whaleGlowFilter)"
               opacity="0.85"
             />
@@ -339,22 +339,22 @@ export default function CyberWhaleHero() {
 
             {/* Glowing Intelligent Whale Eye */}
             <circle cx="582" cy="132" r="5" fill="#ffffff" filter="url(#whaleGlowFilter)" />
-            <circle cx="582" cy="132" r="3" fill="#00d2ff" />
+            <circle cx="582" cy="132" r="3" fill="#8BE23F" />
             <circle cx="580" cy="130" r="1.2" fill="#ffffff" />
 
             {/* Blowhole Luminous Mist Vapor Plume */}
             <path
               d="M545 85 C552 56 565 38 582 26 C576 44 568 68 556 82 Z"
-              fill="#bae6fd"
+              fill="#CDE8D7"
               opacity="0.8"
               filter="url(#whaleGlowFilter)"
             />
             <circle cx="584" cy="24" r="3.5" fill="#ffffff" filter="url(#whaleGlowFilter)" />
-            <circle cx="598" cy="18" r="2.5" fill="#38bdf8" />
-            <circle cx="570" cy="32" r="2.2" fill="#00d2ff" />
+            <circle cx="598" cy="18" r="2.5" fill="#16B83B" />
+            <circle cx="570" cy="32" r="2.2" fill="#8BE23F" />
 
             {/* Dynamic Water Spray Splash Droplets around Breach */}
-            <g fill="#00d2ff" opacity="0.9">
+            <g fill="#8BE23F" opacity="0.9">
               <circle cx="120" cy="298" r="4" filter="url(#whaleGlowFilter)" />
               <circle cx="145" cy="315" r="3" />
               <circle cx="180" cy="338" r="3.5" />
@@ -381,7 +381,7 @@ export default function CyberWhaleHero() {
               top: ripple.y - 20,
               width: 40,
               height: 40,
-              boxShadow: '0 0 25px #00d2ff'
+              boxShadow: '0 0 25px #8BE23F'
             }}
           />
         ))}
@@ -395,7 +395,7 @@ export default function CyberWhaleHero() {
         style={{ x: bubble1X, y: bubble1Y }}
         animate={{ y: [-14, 14, -14], rotate: [0, 8, 0] }}
         transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-4 sm:top-8 right-6 sm:right-12 w-14 sm:w-16 h-14 sm:h-16 rounded-full border-2 border-cyan-300/70 bg-gradient-to-tr from-cyan-400/25 via-sky-300/35 to-white/50 backdrop-blur-xs shadow-[0_0_25px_rgba(0,210,255,0.45)] pointer-events-none z-30"
+        className="absolute top-4 sm:top-8 right-6 sm:right-12 w-14 sm:w-16 h-14 sm:h-16 rounded-full border-2 border-cyan-300/70 bg-gradient-to-tr from-cyan-400/25 via-sky-300/35 to-white/50 backdrop-blur-xs shadow-[0_0_25px_rgba(139, 226, 63,0.45)] pointer-events-none z-30"
       >
         <div className="absolute top-2.5 left-2.5 w-4 h-2.5 rounded-full bg-white/95 rotate-[-35deg]" />
       </motion.div>
@@ -405,7 +405,7 @@ export default function CyberWhaleHero() {
         style={{ x: bubble2X, y: bubble2Y }}
         animate={{ y: [16, -16, 16], rotate: [0, -6, 0] }}
         transition={{ duration: 6.5, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute bottom-10 sm:bottom-16 left-4 sm:left-10 w-16 sm:w-20 h-16 sm:h-20 rounded-full border border-cyan-300/60 bg-gradient-to-tr from-blue-600/25 via-cyan-400/30 to-white/40 backdrop-blur-xs shadow-[0_0_30px_rgba(0,210,255,0.4)] pointer-events-none z-30"
+        className="absolute bottom-10 sm:bottom-16 left-4 sm:left-10 w-16 sm:w-20 h-16 sm:h-20 rounded-full border border-cyan-300/60 bg-gradient-to-tr from-blue-600/25 via-cyan-400/30 to-white/40 backdrop-blur-xs shadow-[0_0_30px_rgba(139, 226, 63,0.4)] pointer-events-none z-30"
       >
         <div className="absolute top-3.5 left-3.5 w-5 h-3 rounded-full bg-white/90 rotate-[-40deg]" />
       </motion.div>
@@ -415,7 +415,7 @@ export default function CyberWhaleHero() {
         style={{ x: bubble3X, y: bubble3Y }}
         animate={{ y: [-10, 10, -10] }}
         transition={{ duration: 4.2, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-1/4 left-10 sm:left-20 w-9 sm:w-11 h-9 sm:h-11 rounded-full border border-cyan-300/80 bg-cyan-400/35 backdrop-blur-xs shadow-[0_0_18px_rgba(0,210,255,0.5)] pointer-events-none z-30"
+        className="absolute top-1/4 left-10 sm:left-20 w-9 sm:w-11 h-9 sm:h-11 rounded-full border border-cyan-300/80 bg-cyan-400/35 backdrop-blur-xs shadow-[0_0_18px_rgba(139, 226, 63,0.5)] pointer-events-none z-30"
       >
         <div className="absolute top-1.5 left-2 w-2.5 h-1.5 rounded-full bg-white/95" />
       </motion.div>

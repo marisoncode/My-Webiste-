@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function LiquidDivider({ flip = false, fill = "#ffffff", bg = "#fafbfc" }) {
+export default function LiquidDivider({ flip = false, fill = "#ffffff", bg = "#EAF7F0" }) {
   return (
     <div 
       className={`w-full overflow-hidden leading-none relative z-20 pointer-events-none ${

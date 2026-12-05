@@ -69,7 +69,7 @@ export default function SpeedLab() {
   };
 
   return (
-    <section id="speed-lab" className="py-24 md:py-32 relative bg-[#fafbfc] overflow-hidden border-t border-slate-200">
+    <section id="speed-lab" className="py-24 md:py-32 relative bg-[#EAF7F0] overflow-hidden border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}

@@ -41,16 +41,16 @@ export default function Footer({ onNavigate }) {
   };
 
   return (
-    <footer className="relative bg-[#07292B] text-white overflow-hidden pt-12 sm:pt-16 pb-8 sm:pb-12 select-none border-t border-[#0d4a4c]">
+    <footer className="relative bg-brand-dark text-white overflow-hidden pt-12 sm:pt-16 pb-8 sm:pb-12 select-none border-t border-[#0B292D]">
       
       {/* Subtle Brand Ambient Glows */}
-      <div className="hidden sm:block absolute top-0 left-1/4 w-[600px] h-[400px] rounded-full bg-[#25A727]/10 blur-[140px] pointer-events-none" />
-      <div className="hidden sm:block absolute bottom-0 right-1/4 w-[700px] h-[500px] rounded-full bg-[#25A727]/10 blur-[150px] pointer-events-none" />
+      <div className="hidden sm:block absolute top-0 left-1/4 w-[600px] h-[400px] rounded-full bg-[#16B83B]/10 blur-[140px] pointer-events-none" />
+      <div className="hidden sm:block absolute bottom-0 right-1/4 w-[700px] h-[500px] rounded-full bg-[#16B83B]/10 blur-[150px] pointer-events-none" />
 
       <div className="max-w-[1536px] mx-auto px-4 sm:px-10 lg:px-14 xl:px-20 relative z-10">
 
         {/* 4-Column Architectural Grid - Fully Responsive across Mobile, Tablet & Desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-8 pb-10 sm:pb-14 border-b border-[#0d4a4c]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-8 pb-10 sm:pb-14 border-b border-[#0B292D]">
           
           {/* Column 1 (4 cols): Brand Logo, Tagline, Description & Social Icons */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-6">
@@ -64,7 +64,7 @@ export default function Footer({ onNavigate }) {
                 <span className="text-2xl sm:text-3xl font-black tracking-tight text-white font-display leading-tight">
                   Hello World Studio
                 </span>
-                <span className="text-xs sm:text-sm font-bold text-[#25A727] tracking-wider mt-1">
+                <span className="text-xs sm:text-sm font-bold text-[#16B83B] tracking-wider mt-1">
                   Learn it. Build it. Launch it.
                 </span>
               </div>
@@ -144,7 +144,7 @@ export default function Footer({ onNavigate }) {
                     if (onNavigate) onNavigate('home');
                     else window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  className="hover:text-[#25A727] transition-colors inline-block py-1"
+                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
                 >
                   Home
                 </a>
@@ -157,7 +157,7 @@ export default function Footer({ onNavigate }) {
                     soundFx.playClick();
                     if (onNavigate) onNavigate('studio');
                   }}
-                  className="hover:text-[#25A727] transition-colors inline-block py-1"
+                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
                 >
                   Web Studio
                 </a>
@@ -170,7 +170,7 @@ export default function Footer({ onNavigate }) {
                     soundFx.playClick();
                     if (onNavigate) onNavigate('academy');
                   }}
-                  className="hover:text-[#25A727] transition-colors inline-block py-1"
+                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
                 >
                   Online Academy
                 </a>
@@ -289,19 +289,19 @@ export default function Footer({ onNavigate }) {
             </h4>
             <ul className="space-y-3 text-sm text-zinc-200 font-medium">
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#25A727] shrink-0" />
-                <a href="mailto:helloworldstudiacademy@gmail.com" className="text-xs sm:text-sm hover:text-[#25A727] transition-colors whitespace-nowrap">
+                <Mail className="w-4 h-4 text-[#16B83B] shrink-0" />
+                <a href="mailto:helloworldstudiacademy@gmail.com" className="text-xs sm:text-sm hover:text-[#16B83B] transition-colors whitespace-nowrap">
                   helloworldstudiocademy@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <PhoneCall className="w-4 h-4 text-[#25A727] shrink-0" />
-                <a href="https://wa.me/917305431802" target="_blank" rel="noopener noreferrer" className="hover:text-[#25A727] transition-colors font-bold text-[#25A727]">
+                <PhoneCall className="w-4 h-4 text-[#16B83B] shrink-0" />
+                <a href="https://wa.me/917305431802" target="_blank" rel="noopener noreferrer" className="hover:text-[#16B83B] transition-colors font-bold text-[#16B83B]">
                   +91 73054 31802
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#25A727] shrink-0" />
+                <MapPin className="w-4 h-4 text-[#16B83B] shrink-0" />
                 <span>Puducherry, India</span>
               </li>
             </ul>
@@ -319,7 +319,7 @@ export default function Footer({ onNavigate }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => soundFx.playWaterSplash()}
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-teal-600 hover:bg-teal-500 text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all hover:scale-105 active:scale-95 shadow-xs"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-gradient text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all hover:-translate-y-0.5 hover:scale-105 active:scale-95 shadow-lg shadow-[#16B83B]/20"
               >
                 <span>Start Project (Rs 999)</span>
                 <ArrowRight className="w-4 h-4" />

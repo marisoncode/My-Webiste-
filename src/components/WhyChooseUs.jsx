@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
             className="text-4xl sm:text-5xl lg:text-6xl font-black text-zinc-950 dark:text-white tracking-tight leading-[1.12] font-display"
           >
             Digital Solutions Designed to <br />
-            <span className="text-[#19A12B]">
+            <span className="text-[#16B83B]">
               Make an Impact.
             </span>
           </motion.h2>

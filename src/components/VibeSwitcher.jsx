@@ -12,30 +12,30 @@ export const vibes = [
   {
     id: 'indigo',
     name: 'Electric Indigo',
-    primary: '#4f46e5',
-    glow: 'rgba(99, 102, 241, 0.08)',
-    dotColor: '#4f46e5'
+    primary: '#16B83B',
+    glow: 'rgba(22, 184, 59, 0.08)',
+    dotColor: '#16B83B'
   },
   {
     id: 'emerald',
     name: 'Emerald Mint',
-    primary: '#059669',
+    primary: '#16B83B',
     glow: 'rgba(16, 185, 129, 0.08)',
-    dotColor: '#059669'
+    dotColor: '#16B83B'
   },
   {
     id: 'cyan',
     name: 'Ocean Cyan',
-    primary: '#0891b2',
+    primary: '#087B43',
     glow: 'rgba(6, 182, 212, 0.08)',
-    dotColor: '#0891b2'
+    dotColor: '#087B43'
   },
   {
     id: 'purple',
     name: 'Royal Purple',
-    primary: '#7c3aed',
+    primary: '#087B43',
     glow: 'rgba(147, 51, 234, 0.08)',
-    dotColor: '#7c3aed'
+    dotColor: '#087B43'
   }
 ];
 
