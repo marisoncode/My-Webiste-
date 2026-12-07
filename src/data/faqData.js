@@ -1,7 +1,7 @@
 export const faqs = [
   {
     question: "How much does a complete website cost?",
-    answer: "Our website packages start at ₹999 (Rs 999) under our special launch offer! Whether you need a portfolio, a high-converting landing page, or a complete business presence, you get custom responsive React design, direct WhatsApp integration, and cloud hosting starting at ₹999 with zero hidden charges."
+    answer: "Our website pricing is tailored to your scope — whether you need a focused portfolio, a high-converting landing page, or a complete business website with custom responsive UI, WhatsApp integration, and cloud hosting. Reach out on WhatsApp or our Contact page for a custom quote."
   },
   {
     question: "How long will it take to build and launch my website?",
@@ -17,10 +17,10 @@ export const faqs = [
   },
   {
     question: "How do payments work?",
-    answer: "For our transparent ₹999 launch pricing, payment is handled seamlessly via UPI, Google Pay, PhonePe, or bank transfer directly with our team on WhatsApp."
+    answer: "Payments are handled seamlessly via UPI, Google Pay, PhonePe, or bank transfer directly with our team once your project scope and quote are confirmed."
   },
   {
     question: "How do I get started?",
-    answer: "Just send a quick message on WhatsApp to +91 93423 31802 with your business name and what kind of website you're looking for. We will discuss your vision, share relevant examples, and begin your ₹999 website immediately."
+    answer: "Just send a quick message on WhatsApp to +91 93423 31802 with your business name and what kind of website you're looking for. We will discuss your vision, share relevant examples, and get started right away."
   }
 ];

@@ -37,6 +37,6 @@ export const testimonials = [
 export const agencyStats = [
   { value: "100+", rawNum: 100, suffix: "+", label: "Websites Delivered", subtext: "Across India & globally" },
   { value: "98%", rawNum: 98, suffix: "%", label: "Client Satisfaction", subtext: "Verified 5-Star Reviews" },
-  { value: "₹999", rawNum: 999, prefix: "₹", label: "Starts at ₹999", subtext: "Flat transparent launch offer" },
+  { value: "48-72h", rawNum: 72, suffix: "h", label: "Fast Launch", subtext: "Rapid milestone delivery" },
   { value: "0.6s", rawNum: 0.6, suffix: "s", label: "Core Web Vitals", subtext: "Lightning fast code" }
 ];

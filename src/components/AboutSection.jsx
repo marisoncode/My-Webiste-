@@ -159,13 +159,13 @@ export default function AboutSection({ siteMode = 'studio' }) {
               </div>
               <div>
                 <div className="text-3xl font-black text-zinc-950 dark:text-white font-display">
-                  {isAcademy ? '1-on-1' : <AnimatedCounter value={999} prefix="Rs " duration={2.0} />}
+                  {isAcademy ? '1-on-1' : '48–72h'}
                 </div>
                 <div className="text-sm font-extrabold text-zinc-800 dark:text-zinc-200 mt-1">
-                  {isAcademy ? 'Direct Mentorship' : 'Starts at Rs 999'}
+                  {isAcademy ? 'Direct Mentorship' : 'Fast Launch'}
                 </div>
                 <div className="text-[13px] text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
-                  {isAcademy ? 'Doubt Clearing' : 'Launch Offer'}
+                  {isAcademy ? 'Doubt Clearing' : 'Mobile First'}
                 </div>
               </div>
             </motion.div>

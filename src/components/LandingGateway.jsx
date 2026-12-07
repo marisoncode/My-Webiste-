@@ -98,7 +98,7 @@ export default function LandingGateway({ onNavigate, onOpenCounselling }) {
 
               {/* Crisp Value Prop */}
               <p className="text-[16px] sm:text-[17px] text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-xl">
-                Custom websites, SEO &amp; Google Maps starting at <strong className="text-zinc-950 dark:text-white">₹999</strong> for businesses — plus live online coding classes in Frontend, JavaScript, React, Python, FastAPI &amp; Gen AI.
+                Custom websites, SEO &amp; Google Maps for growing businesses — plus live online coding classes in Frontend, JavaScript, React, Python, FastAPI &amp; Gen AI.
               </p>
 
               {/* 2 Big CTA Buttons */}

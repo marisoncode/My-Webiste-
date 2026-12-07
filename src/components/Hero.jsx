@@ -114,7 +114,7 @@ export default function Hero({ onOpenQuote, siteMode = 'studio', onSelectMode, o
               <p className="text-[16px] sm:text-[17px] text-zinc-600 dark:text-zinc-300 max-w-xl leading-relaxed font-normal">
                 {isAcademy
                   ? 'Live online coding classes in Frontend Development, JavaScript, React, Python, Python Full Stack with FastAPI, and Python Full Stack with Gen AI.'
-                  : 'Custom websites, focused landing pages, Google SEO, and Business Profile setup — everything your brand needs to stand out and get discovered online, starting at ₹999.'}
+                  : 'Custom websites, focused landing pages, Google SEO, and Business Profile setup — everything your brand needs to stand out and get discovered online.'}
               </p>
 
               {/* Action Buttons */}

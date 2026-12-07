@@ -147,7 +147,7 @@ export default function App() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    "Hi Hello World Studio! I'm visiting your website and would like to inquire about building a website starting at Rs 999."
+    "Hi Hello World Studio! I'm visiting your website and would like to inquire about building a website."
   );
 
   return (
@@ -213,9 +213,14 @@ export default function App() {
             transition={{ duration: 0.25 }}
             className="flex-1 relative z-10 pt-2"
           >
-            <LandingGateway onNavigate={navigateTo} />
+            <LandingGateway
+              onNavigate={navigateTo}
+              onOpenCounselling={(mode, topic = '') => {
+                soundFx.playClick();
+                setCounsellingModal({ open: true, mode, topic });
+              }}
+            />
             <OceanicWave mode="toDark" />
-            <ContactSection prefilledService={prefilledService} />
           </motion.main>
         ) : (
           <motion.main

@@ -90,7 +90,7 @@ export default function ServicesSection({ onSelectService, siteMode = 'studio' }
           >
             {isAcademy
               ? 'Hands-on online training in Frontend, JavaScript, Python, React, MERN Stack, and Generative AI with live mentorship.'
-              : 'From stunning bespoke designs to Google SEO & Maps setup, we provide complete digital solutions starting at just ₹999.'}
+              : 'From stunning bespoke designs to Google SEO & Maps setup, we provide complete digital solutions for your business.'}
           </motion.p>
 
           {/* Explore All Services Action Button */}
@@ -169,7 +169,7 @@ export default function ServicesSection({ onSelectService, siteMode = 'studio' }
                     <div className="pt-3 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between mt-auto relative z-10">
                       <span className="text-[13px] font-extrabold text-teal-800 dark:text-teal-300 bg-teal-50 dark:bg-teal-950 border border-teal-200 dark:border-teal-800 px-3 py-1 rounded-full flex items-center gap-1.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-teal-500" />
-                        <span>{isAcademy ? service.timeline : 'Starts at Rs 999'}</span>
+                        <span>{isAcademy ? service.timeline : 'Custom Quote'}</span>
                       </span>
 
                       <button

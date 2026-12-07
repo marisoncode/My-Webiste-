@@ -82,7 +82,7 @@ export default function WhyChooseUs() {
             transition={{ delay: 0.2 }}
             className="mt-5 text-lg sm:text-xl text-zinc-600 dark:text-zinc-400 leading-relaxed font-normal max-w-2xl mx-auto"
           >
-            Clean website design, Google SEO, and Google Business Profile setup — starting at just ₹999.
+            Clean website design, Google SEO, and Google Business Profile setup — built for real business growth.
           </motion.p>
         </div>
 
@@ -220,7 +220,7 @@ export default function WhyChooseUs() {
           className="mt-20 pt-10 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-center gap-5 text-center"
         >
           <a
-            href="https://wa.me/919342331802?text=Hello%20MJ%20Web%20Design%20Studio!%20I'd%20like%20to%20know%20more%20about%20your%20website%20packages%20starting%20at%20Rs%20999."
+            href="https://wa.me/919342331802?text=Hello%20Hello%20World%20Studio!%20I'd%20like%20to%20know%20more%20about%20your%20website%20services."
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => soundFx.playWaterSplash()}
@@ -232,7 +232,7 @@ export default function WhyChooseUs() {
           </a>
 
           <span className="text-sm text-zinc-800 dark:text-zinc-200 font-bold px-5 py-3 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 shadow-xs">
-            Starts at Rs 999 • No Hidden Fees • 100% Guaranteed
+            Transparent Pricing • No Hidden Fees • 100% Guaranteed
           </span>
         </motion.div>
 

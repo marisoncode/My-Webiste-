@@ -47,7 +47,7 @@ export default function Footer({ onNavigate }) {
             </div>
 
             <p className="text-[14px] sm:text-[15px] text-slate-300 leading-relaxed font-normal max-w-sm">
-              We design and develop extraordinary digital experiences that help businesses grow, stand out and succeed online. Handcrafted with React & Three.js starting at just ₹999.
+              We design and develop extraordinary digital experiences that help businesses grow, stand out and succeed online. Handcrafted with React &amp; modern web tools.
             </p>
 
             {/* Social Icons in rounded pills with high visibility */}
@@ -182,7 +182,7 @@ export default function Footer({ onNavigate }) {
                   }}
                   className="hover:text-cyan-300 transition-colors inline-block py-1"
                 >
-                  Website Design (Starts at ₹999)
+                  Website Design
                 </a>
               </li>
               <li>

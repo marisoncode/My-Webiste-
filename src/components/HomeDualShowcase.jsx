@@ -171,7 +171,7 @@ export default function HomeDualShowcase({ onNavigate }) {
                   >
                     <div className="flex items-center justify-between gap-2 mb-3">
                       <span className="px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#19A12B] text-[13px] font-bold text-[#07292B] dark:text-[#25A727]">
-                        Starts ₹999
+                        Custom UI
                       </span>
                       <span className="text-[13px] font-bold text-zinc-500 dark:text-zinc-400">
                         48–72h Launch
