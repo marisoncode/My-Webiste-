@@ -6,7 +6,9 @@ import {
   Sparkles, 
   ArrowRight,
   CheckCircle2,
-  MapPin
+  MapPin,
+  Globe,
+  GraduationCap
 } from 'lucide-react';
 import { soundFx } from '../utils/soundEffects';
 
@@ -14,9 +16,16 @@ export default function ContactSection({
   prefilledService, 
   prefilledScope, 
   prefilledPackage,
-  siteMode = 'studio'
+  siteMode = 'studio',
+  allowModeSwitch = false
 }) {
-  const isAcademy = siteMode === 'academy';
+  const [localMode, setLocalMode] = useState(siteMode);
+  useEffect(() => {
+    setLocalMode(siteMode);
+  }, [siteMode]);
+
+  const effectiveMode = allowModeSwitch ? localMode : siteMode;
+  const isAcademy = effectiveMode === 'academy';
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -26,10 +35,28 @@ export default function ContactSection({
   });
 
   useEffect(() => {
-    setFormData(prev => ({
-      ...prev,
-      service: isAcademy ? 'Frontend Development' : 'Website Design'
-    }));
+    setFormData(prev => {
+      const academyCourses = [
+        'Frontend Development',
+        'JavaScript',
+        'React',
+        'Python',
+        'Python Full Stack with FastAPI',
+        'Python Full Stack with Gen AI'
+      ];
+      const studioServices = [
+        'Website Design',
+        'Landing Page',
+        'SEO Optimization',
+        'Google Business Profile'
+      ];
+      const validList = isAcademy ? academyCourses : studioServices;
+      if (validList.includes(prev.service)) return prev;
+      return {
+        ...prev,
+        service: isAcademy ? 'Frontend Development' : 'Website Design'
+      };
+    });
   }, [isAcademy]);
 
   const [submitted, setSubmitted] = useState(false);
@@ -197,16 +224,50 @@ export default function ContactSection({
           <div className="lg:col-span-6 flex flex-col">
             <div className="h-full rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] overflow-hidden shadow-sm transition-all duration-300 flex flex-col">
               {/* Matching Card Header Bar */}
-              <div className="px-6 py-3.5 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-2">
+              <div className="px-4 sm:px-6 py-3.5 border-b border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-[14px] sm:text-[15px] font-bold text-[#07292B] dark:text-white">
                   {isAcademy ? 'Course Admission Enquiry' : 'Project Enquiry'}
                 </span>
-                <span className="text-[13px] font-bold px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] text-[#25A727] dark:text-[#25A727] border border-teal-200 dark:border-[#07292B]">
+                <span className="text-[13px] font-bold px-3 py-1 rounded-full bg-teal-50 dark:bg-[#07292B] text-[#25A727] dark:text-[#25A727] border border-teal-200 dark:border-[#07292B] whitespace-nowrap shrink-0">
                   Replies in 2 hrs
                 </span>
               </div>
 
               <div className="p-6 sm:p-8 flex-1 flex flex-col justify-center">
+              {allowModeSwitch && !submitted && (
+                <div className="mb-5 grid grid-cols-2 gap-2 p-1.5 rounded-2xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundFx.playClick();
+                      setLocalMode('studio');
+                    }}
+                    className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[14px] font-bold flex items-center justify-center gap-2 transition-all ${
+                      !isAcademy
+                        ? 'bg-[#07292B] text-white shadow-xs'
+                        : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
+                    }`}
+                  >
+                    <Globe className="w-4 h-4 text-[#25A727] shrink-0" />
+                    <span>Web Design Enquiry</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundFx.playClick();
+                      setLocalMode('academy');
+                    }}
+                    className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[14px] font-bold flex items-center justify-center gap-2 transition-all ${
+                      isAcademy
+                        ? 'bg-[#25A727] text-white shadow-xs'
+                        : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
+                    }`}
+                  >
+                    <GraduationCap className="w-4 h-4 shrink-0" />
+                    <span>Online Class Enquiry</span>
+                  </button>
+                </div>
+              )}
               {submitted ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.95 }}

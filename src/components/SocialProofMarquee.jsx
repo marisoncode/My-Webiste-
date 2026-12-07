@@ -130,7 +130,7 @@ export default function SocialProofMarquee({ siteMode = 'studio' }) {
             return (
               <div
                 key={`${item.title}-${idx}`}
-                className="run-border-card w-52 h-44 sm:w-60 sm:h-60 shrink-0 p-4 sm:p-5 rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 shadow-xs transition-colors flex flex-col justify-between group"
+                className="run-border-card w-72 sm:w-80 min-h-[220px] sm:min-h-[240px] shrink-0 p-5 sm:p-6 rounded-2xl bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 shadow-xs transition-colors flex flex-col justify-between gap-3 group"
               >
                 <RunningBorder />
                 <div className="flex items-center justify-between">
@@ -146,7 +146,7 @@ export default function SocialProofMarquee({ siteMode = 'studio' }) {
                   <h4 className="text-base font-black text-zinc-950 dark:text-white font-display mb-1.5 group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
                     {item.title}
                   </h4>
-                  <p className="text-[14px] text-zinc-600 dark:text-zinc-400 leading-relaxed line-clamp-2">
+                  <p className="text-[14px] text-zinc-600 dark:text-zinc-300 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>

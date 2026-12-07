@@ -147,6 +147,7 @@ export default function ContactPage({ onBackHome, prefilledService }) {
       {/* Full Enquiry Form + Map */}
       <ContactSection
         prefilledService={prefilledService}
+        allowModeSwitch
         siteMode={
           prefilledService &&
           [
