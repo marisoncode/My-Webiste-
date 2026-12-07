@@ -1,70 +1,106 @@
-import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useState, useRef, useEffect } from 'react';
+import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import {
   Globe,
   Code2,
   ArrowRight,
-  Search,
-  MapPin,
-  MessageCircle,
+  Zap,
+  TrendingUp,
+  CheckCircle2,
+  Monitor,
+  Tablet,
+  Smartphone,
   Terminal,
   Cpu,
-  Layers,
-  CheckCircle2,
-  Zap
+  Layers
 } from 'lucide-react';
-import TiltCard from './TiltCard';
 import RunningBorder from './RunningBorder';
 import { soundFx } from '../utils/soundEffects';
 
+const DEVICES = [
+  { id: 'mobile', label: 'Mobile', widthClass: 'w-60 max-w-full', badge: '375px', icon: Smartphone },
+  { id: 'tablet', label: 'Tab', widthClass: 'w-[84%] max-w-full', badge: '768px', icon: Tablet },
+  { id: 'desktop', label: 'Desktop', widthClass: 'w-full', badge: '1440px', icon: Monitor }
+];
+
 export default function HomeDualShowcase({ onNavigate }) {
   const [activeTab, setActiveTab] = useState('studio');
-  const [isPaused, setIsPaused] = useState(false);
+  const [deviceIdx, setDeviceIdx] = useState(2);
+  const [isHovered, setIsHovered] = useState(false);
+
+  const stageRef = useRef(null);
+  const mouseX = useMotionValue(0);
+  const mouseY = useMotionValue(0);
+
+  const smoothX = useSpring(mouseX, { stiffness: 180, damping: 20 });
+  const smoothY = useSpring(mouseY, { stiffness: 180, damping: 20 });
+
+  const rotateX = useTransform(smoothY, [-0.5, 0.5], [10, -10]);
+  const rotateY = useTransform(smoothX, [-0.5, 0.5], [-10, 10]);
 
   useEffect(() => {
-    if (isPaused) return undefined;
+    if (isHovered) return undefined;
     const timer = setInterval(() => {
-      setActiveTab((prev) => (prev === 'studio' ? 'academy' : 'studio'));
-    }, 4500);
+      setDeviceIdx((prev) => (prev + 1) % DEVICES.length);
+    }, 2400);
     return () => clearInterval(timer);
-  }, [isPaused]);
+  }, [isHovered]);
 
-  const isStudio = activeTab === 'studio';
+  const handleMouseMove = (e) => {
+    if (!stageRef.current) return;
+    const rect = stageRef.current.getBoundingClientRect();
+    mouseX.set((e.clientX - rect.left) / rect.width - 0.5);
+    mouseY.set((e.clientY - rect.top) / rect.height - 0.5);
+  };
+
+  const handleMouseLeave = () => {
+    setIsHovered(false);
+    mouseX.set(0);
+    mouseY.set(0);
+  };
+
+  const currentDevice = DEVICES[deviceIdx];
 
   return (
     <div
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-      className="relative w-full"
+      ref={stageRef}
+      onMouseMove={handleMouseMove}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={handleMouseLeave}
+      className="relative w-full py-2 perspective-[1200px] select-none"
     >
-      <TiltCard
-        tiltDegree={6}
-        className="run-border-card rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-xl overflow-hidden"
+      <motion.div
+        style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}
+        className="run-border-card relative rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-2xl overflow-hidden"
       >
         <RunningBorder rx={24} />
 
-        {/* Interactive Tab Switcher Header */}
-        <div className="p-4 sm:p-5 border-b border-zinc-100 dark:border-zinc-800 flex items-center justify-between gap-2 bg-zinc-50/70 dark:bg-zinc-950/60">
-          <div className="flex items-center gap-1.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-            <span className="w-2.5 h-2.5 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-            <span className="w-2.5 h-2.5 rounded-full bg-[#16B83B]" />
+        {/* Browser Window Chrome Header */}
+        <div className="px-4 sm:px-5 py-3.5 bg-zinc-50 dark:bg-zinc-950 border-b border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <span className="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700" />
+            <span className="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700" />
+            <span className="w-3 h-3 rounded-full bg-[#25A727]" />
+            <span className="ml-2 px-3 py-1 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-[13px] font-semibold text-zinc-700 dark:text-zinc-300">
+              helloworldstudio.in
+            </span>
           </div>
 
-          <div className="inline-flex p-1 rounded-full bg-zinc-200/70 dark:bg-zinc-800">
+          {/* Interactive Mode Tabs */}
+          <div className="inline-flex p-1 rounded-full bg-zinc-200/80 dark:bg-zinc-800">
             <button
               type="button"
               onClick={() => {
                 soundFx.playClick();
                 setActiveTab('studio');
               }}
-              className={`px-3.5 py-1.5 rounded-full text-sm font-black transition-all flex items-center gap-1.5 ${
-                isStudio
-                  ? 'bg-[#06383B] text-white shadow-xs'
-                  : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
+              className={`px-3.5 py-1.5 rounded-full text-[13px] font-bold transition-all flex items-center gap-1.5 ${
+                activeTab === 'studio'
+                  ? 'bg-[#07292B] text-white shadow-xs'
+                  : 'text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
               }`}
             >
-              <Globe className="w-3.5 h-3.5 text-[#16B83B]" />
+              <Globe className="w-3.5 h-3.5 text-[#25A727]" />
               <span>Web Studio</span>
             </button>
             <button
@@ -73,167 +109,186 @@ export default function HomeDualShowcase({ onNavigate }) {
                 soundFx.playClick();
                 setActiveTab('academy');
               }}
-              className={`px-3.5 py-1.5 rounded-full text-sm font-black transition-all flex items-center gap-1.5 ${
-                !isStudio
-                  ? 'bg-[#16B83B] text-white shadow-xs'
-                  : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
+              className={`px-3.5 py-1.5 rounded-full text-[13px] font-bold transition-all flex items-center gap-1.5 ${
+                activeTab === 'academy'
+                  ? 'bg-[#25A727] text-white shadow-xs'
+                  : 'text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
               }`}
             >
               <Code2 className="w-3.5 h-3.5" />
-              <span>Coding Academy</span>
+              <span>Academy</span>
             </button>
           </div>
         </div>
 
-        {/* Dynamic Dual Preview Body */}
-        <div className="p-5 sm:p-7">
+        {/* Main 3D Stage Body */}
+        <div className="p-5 sm:p-6 space-y-5">
           <AnimatePresence mode="wait">
-            {isStudio ? (
+            {activeTab === 'studio' ? (
               <motion.div
-                key="studio-preview"
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -10 }}
-                transition={{ duration: 0.25 }}
-                className="space-y-5"
+                key="studio-stage"
+                initial={{ opacity: 0, x: -12 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: 12 }}
+                transition={{ duration: 0.22 }}
+                className="space-y-4"
               >
-                {/* Mini Website & Google Rank Visual */}
-                <div className="p-4 sm:p-5 rounded-2xl bg-[#06383B] text-white">
-                  <div className="flex items-center justify-between gap-3 mb-4">
-                    <div className="px-3 py-1 rounded-full bg-white/10 text-xs font-mono text-zinc-200 truncate">
-                      https://yourbusiness.in
-                    </div>
-                    <span className="px-2.5 py-1 rounded-full bg-[#16B83B] text-white text-sm font-black shrink-0">
-                      Starts ₹999
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-3 gap-2.5">
-                    {[
-                      { icon: Zap, label: 'Load Speed', val: '0.6s' },
-                      { icon: Search, label: 'Google SEO', val: 'Indexed' },
-                      { icon: MapPin, label: 'Google Maps', val: 'Verified' }
-                    ].map((stat) => {
-                      const StatIcon = stat.icon;
+                {/* Device Selector Bar */}
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[13px] font-bold text-[#19A12B] uppercase tracking-wider">
+                    Responsive Preview • {currentDevice.badge}
+                  </span>
+                  <div className="flex items-center gap-1 bg-zinc-100 dark:bg-zinc-950 p-1 rounded-full border border-zinc-200 dark:border-zinc-800">
+                    {DEVICES.map((dev, idx) => {
+                      const DevIcon = dev.icon;
+                      const active = idx === deviceIdx;
                       return (
-                        <div
-                          key={stat.label}
-                          className="p-3 rounded-xl bg-white/10 border border-white/10 text-left"
+                        <button
+                          key={dev.id}
+                          type="button"
+                          onClick={() => {
+                            soundFx.playClick();
+                            setDeviceIdx(idx);
+                          }}
+                          className={`px-2.5 py-1 rounded-full text-[13px] font-bold flex items-center gap-1 transition-colors ${
+                            active
+                              ? 'bg-[#07292B] text-white'
+                              : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white'
+                          }`}
                         >
-                          <StatIcon className="w-4 h-4 text-[#16B83B] mb-1.5" />
-                          <div className="text-sm text-zinc-300 font-semibold">{stat.label}</div>
-                          <div className="text-sm font-black text-white">{stat.val}</div>
-                        </div>
+                          <DevIcon className="w-3.5 h-3.5" />
+                          <span className="hidden sm:inline">{dev.label}</span>
+                        </button>
                       );
                     })}
                   </div>
                 </div>
 
-                {/* Studio Summary + Direct Link */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
-                  <div>
-                    <div className="text-sm font-black uppercase tracking-wider text-[#087B43]">
-                      For Business Owners
-                    </div>
-                    <h3 className="text-lg font-black text-zinc-950 dark:text-white font-display">
-                      Custom Sites, SEO &amp; WhatsApp Leads
-                    </h3>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundFx.playClick();
-                      onNavigate('studio');
-                    }}
-                    className="px-5 py-2.5 rounded-full bg-brand-gradient hover:brightness-105 text-white text-sm font-black uppercase tracking-wider inline-flex items-center justify-center gap-2 transition-colors shrink-0"
+                {/* Responsive Website Mockup Canvas */}
+                <div className="rounded-2xl bg-zinc-100 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 p-4 flex items-center justify-center min-h-[185px]">
+                  <div
+                    className={`bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-sm p-4 transition-all duration-500 ${currentDevice.widthClass}`}
                   >
-                    <span>Explore Studio</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                    <div className="flex items-center justify-between gap-2 mb-3">
+                      <span className="px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#19A12B] text-[13px] font-bold text-[#07292B] dark:text-[#25A727]">
+                        Starts ₹999
+                      </span>
+                      <span className="text-[13px] font-bold text-zinc-500 dark:text-zinc-400">
+                        48–72h Launch
+                      </span>
+                    </div>
+                    <div className="text-lg font-black text-zinc-950 dark:text-white font-display leading-snug">
+                      Crafted to <span className="text-[#19A12B]">Convert</span> Visitors.
+                    </div>
+                    <p className="mt-1.5 text-[14px] text-zinc-600 dark:text-zinc-300 leading-snug">
+                      Custom React UI, Google Search SEO &amp; Maps setup built for instant client leads.
+                    </p>
+                  </div>
                 </div>
               </motion.div>
             ) : (
               <motion.div
-                key="academy-preview"
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -10 }}
-                transition={{ duration: 0.25 }}
-                className="space-y-5"
+                key="academy-stage"
+                initial={{ opacity: 0, x: 12 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -12 }}
+                transition={{ duration: 0.22 }}
+                className="space-y-4"
               >
-                {/* Mini Live Code Terminal Visual */}
-                <div className="p-4 sm:p-5 rounded-2xl bg-zinc-950 text-white border border-zinc-800">
-                  <div className="flex items-center justify-between gap-3 mb-3">
-                    <div className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400">
-                      <Terminal className="w-3.5 h-3.5 text-[#16B83B]" />
-                      <span>live-batch.jsx</span>
-                    </div>
-                    <span className="px-2.5 py-1 rounded-full bg-[#06383B] border border-[#16B83B]/40 text-[#16B83B] text-sm font-black">
-                      100% Live Online
-                    </span>
-                  </div>
-
-                  <div className="font-mono text-xs space-y-1.5 text-zinc-300 bg-zinc-900/90 p-3.5 rounded-xl border border-zinc-800">
-                    <div>
-                      <span className="text-[#16B83B]">const</span> track = [
-                      <span className="text-white">"Frontend &amp; JS"</span>,{' '}
-                      <span className="text-white">"React &amp; MERN"</span>];
-                    </div>
-                    <div>
-                      <span className="text-[#16B83B]">const</span> next = [
-                      <span className="text-white">"Python"</span>,{' '}
-                      <span className="text-white">"Generative AI"</span>];
-                    </div>
-                    <div className="text-zinc-400 flex items-center gap-1.5 pt-1">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#16B83B]" />
-                      <span>Build real apps with live mentor feedback</span>
-                    </div>
-                  </div>
+                {/* Live Code Classroom Header */}
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[13px] font-bold text-[#19A12B] uppercase tracking-wider flex items-center gap-1.5">
+                    <Terminal className="w-4 h-4" />
+                    <span>Live Mentor Classroom</span>
+                  </span>
+                  <span className="px-3 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#19A12B] text-[13px] font-bold text-[#07292B] dark:text-[#25A727]">
+                    100% Online
+                  </span>
                 </div>
 
-                {/* Academy Summary + Direct Link */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
-                  <div>
-                    <div className="text-sm font-black uppercase tracking-wider text-[#087B43]">
-                      For Students &amp; Learners
+                {/* Live Coding Canvas */}
+                <div className="rounded-2xl bg-zinc-950 border border-zinc-800 p-4 sm:p-5 min-h-[185px] flex flex-col justify-between text-white">
+                  <div className="font-mono text-[14px] space-y-1.5 text-zinc-300">
+                    <div>
+                      <span className="text-[#25A727]">const</span> ui = [
+                      <span className="text-white">"Frontend"</span>,{' '}
+                      <span className="text-white">"JavaScript"</span>,{' '}
+                      <span className="text-white">"React"</span>];
                     </div>
-                    <h3 className="text-lg font-black text-zinc-950 dark:text-white font-display">
-                      Frontend, MERN, Python &amp; Gen AI
-                    </h3>
+                    <div>
+                      <span className="text-[#25A727]">const</span> stack = [
+                      <span className="text-white">"Python"</span>,{' '}
+                      <span className="text-white">"FastAPI"</span>,{' '}
+                      <span className="text-white">"Gen AI"</span>];
+                    </div>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundFx.playClick();
-                      onNavigate('academy');
-                    }}
-                    className="px-5 py-2.5 rounded-full bg-[#16B83B] hover:bg-[#06383B] text-white text-sm font-black uppercase tracking-wider inline-flex items-center justify-center gap-2 transition-colors shrink-0"
-                  >
-                    <span>Explore Academy</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  <div className="pt-3 mt-3 border-t border-zinc-800 flex flex-wrap gap-2">
+                    {[
+                      { icon: Code2, label: 'Live Doubt Clearing' },
+                      { icon: Layers, label: 'Portfolio Projects' },
+                      { icon: Cpu, label: 'Real AI Tools' }
+                    ].map((tag) => {
+                      const TagIcon = tag.icon;
+                      return (
+                        <span
+                          key={tag.label}
+                          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-zinc-900 border border-zinc-800 text-[13px] font-semibold text-zinc-200"
+                        >
+                          <TagIcon className="w-3.5 h-3.5 text-[#25A727]" />
+                          {tag.label}
+                        </span>
+                      );
+                    })}
+                  </div>
                 </div>
               </motion.div>
             )}
           </AnimatePresence>
 
-          {/* Bottom Unified Capabilities Strip */}
-          <div className="mt-5 pt-4 border-t border-zinc-100 dark:border-zinc-800 grid grid-cols-3 gap-2 text-center">
-            <div className="px-2 py-1.5 rounded-xl bg-zinc-50 dark:bg-zinc-950">
-              <Layers className="w-4 h-4 text-[#16B83B] mx-auto mb-1" />
-              <div className="text-sm font-bold text-zinc-700 dark:text-zinc-300">Real Projects</div>
-            </div>
-            <div className="px-2 py-1.5 rounded-xl bg-zinc-50 dark:bg-zinc-950">
-              <MessageCircle className="w-4 h-4 text-[#16B83B] mx-auto mb-1" />
-              <div className="text-sm font-bold text-zinc-700 dark:text-zinc-300">Direct Mentors</div>
-            </div>
-            <div className="px-2 py-1.5 rounded-xl bg-zinc-50 dark:bg-zinc-950">
-              <Cpu className="w-4 h-4 text-[#16B83B] mx-auto mb-1" />
-              <div className="text-sm font-bold text-zinc-700 dark:text-zinc-300">Modern Tech</div>
-            </div>
+          {/* Unified Studio & Academy Metrics Strip */}
+          <div className="grid grid-cols-3 gap-3">
+            {[
+              { icon: Zap, val: '0.6s', label: 'Site Speed' },
+              { icon: TrendingUp, val: '99+', label: 'SEO Score' },
+              { icon: CheckCircle2, val: '6 Courses', label: 'Live Code' }
+            ].map((metric) => {
+              const MetricIcon = metric.icon;
+              return (
+                <div
+                  key={metric.label}
+                  className="p-3 rounded-2xl bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-center"
+                >
+                  <MetricIcon className="w-4 h-4 text-[#25A727] mx-auto mb-1" />
+                  <div className="text-base sm:text-lg font-black text-zinc-950 dark:text-white font-display">
+                    {metric.val}
+                  </div>
+                  <div className="text-[13px] font-semibold text-zinc-600 dark:text-zinc-300">
+                    {metric.label}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Bottom Direct Route Strip */}
+          <div className="pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-3">
+            <span className="text-[13px] sm:text-[14px] font-semibold text-zinc-600 dark:text-zinc-300">
+              Puducherry Studio &amp; Online Academy
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playClick();
+                onNavigate(activeTab === 'studio' ? 'studio' : 'academy');
+              }}
+              className="px-4 py-2 rounded-full bg-[#07292B] hover:bg-[#25A727] text-white text-[13px] sm:text-[14px] font-bold inline-flex items-center gap-1.5 transition-colors"
+            >
+              <span>{activeTab === 'studio' ? 'Open Web Studio' : 'Open Academy'}</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
           </div>
         </div>
-      </TiltCard>
+      </motion.div>
     </div>
   );
 }

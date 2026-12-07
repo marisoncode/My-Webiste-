@@ -23,7 +23,7 @@ export default function FaqSection({ onBackHome, onContact }) {
                 soundFx.playClick();
                 onBackHome();
               }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-teal-500 text-xs font-bold uppercase tracking-wider text-zinc-800 dark:text-zinc-200 shadow-xs transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-teal-500 text-[13px] font-bold uppercase tracking-wider text-zinc-800 dark:text-zinc-200 shadow-xs transition-all"
             >
               <ArrowLeft className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
               <span>Back to Home</span>
@@ -36,7 +36,7 @@ export default function FaqSection({ onBackHome, onContact }) {
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-900 text-xs font-bold uppercase tracking-wider mb-4"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200 text-teal-900 text-[13px] font-bold uppercase tracking-wider mb-4"
           >
             <HelpCircle className="w-3.5 h-3.5 text-teal-600" />
             Frequently Asked Questions
@@ -50,7 +50,7 @@ export default function FaqSection({ onBackHome, onContact }) {
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-zinc-950 tracking-tight font-display"
           >
             Everything You Need to Know <br />
-            <span className="text-[#16B83B]">Before Starting Your Project</span>
+            <span className="text-[#25A727]">Before Starting Your Project</span>
           </motion.h2>
 
           <motion.p
@@ -58,7 +58,7 @@ export default function FaqSection({ onBackHome, onContact }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="mt-4 text-base sm:text-lg text-zinc-600 leading-relaxed"
+            className="mt-4 text-[16px] sm:text-[17px] text-zinc-600 leading-relaxed"
           >
             Clear, honest answers to common questions about timelines, pricing, CMS handoffs, and warranties.
           </motion.p>
@@ -86,7 +86,7 @@ export default function FaqSection({ onBackHome, onContact }) {
                   onClick={() => toggle(index)}
                   className="w-full p-6 text-left flex items-center justify-between gap-4 focus:outline-none"
                 >
-                  <span className="text-base sm:text-lg font-bold text-zinc-950 font-display">
+                  <span className="text-[16px] sm:text-[17px] font-bold text-zinc-950 font-display">
                     {faq.question}
                   </span>
                   <div
@@ -132,7 +132,7 @@ export default function FaqSection({ onBackHome, onContact }) {
               soundFx.playWaterSplash();
               if (onContact) onContact();
             }}
-            className="px-6 py-3 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-xs font-black uppercase tracking-wider inline-flex items-center gap-2 transition-colors shrink-0"
+            className="px-6 py-3 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-[13px] font-black uppercase tracking-wider inline-flex items-center gap-2 transition-colors shrink-0"
           >
             <span>Contact Us</span>
             <ArrowRight className="w-4 h-4" />

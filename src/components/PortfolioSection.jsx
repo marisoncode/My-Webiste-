@@ -125,7 +125,7 @@ export default function PortfolioSection({ onOpenCaseStudy }) {
 
                     {/* Category Pill Over Image */}
                     <div className="absolute top-4 left-4 z-10">
-                      <span className="px-3 py-1 rounded-full bg-white/95 backdrop-blur-md border border-slate-200 text-[11px] font-bold text-slate-800 shadow-sm">
+                      <span className="px-3 py-1 rounded-full bg-white/95 backdrop-blur-md border border-slate-200 text-xs font-bold text-slate-800 shadow-sm">
                         {project.categoryLabel}
                       </span>
                     </div>
@@ -170,13 +170,13 @@ export default function PortfolioSection({ onOpenCaseStudy }) {
                         {project.tags.slice(0, 3).map((tag, i) => (
                           <span
                             key={i}
-                            className="px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200 text-[10px] font-mono font-semibold text-slate-700"
+                            className="px-2.5 py-1 rounded-md bg-slate-100 border border-slate-200 text-xs font-mono font-semibold text-slate-700"
                           >
                             {tag}
                           </span>
                         ))}
                         {project.tags.length > 3 && (
-                          <span className="px-2 py-0.5 rounded-md bg-slate-100 text-[10px] font-mono text-slate-500">
+                          <span className="px-2 py-0.5 rounded-md bg-slate-100 text-xs font-mono text-slate-500">
                             +{project.tags.length - 3} more
                           </span>
                         )}
@@ -204,12 +204,12 @@ export default function PortfolioSection({ onOpenCaseStudy }) {
             Looking for something tailored to your exact industry or brand style?
           </p>
           <a
-            href="https://wa.me/917305431802?text=Hello%20MJ%20Digital%20Studio!%20Can%20you%20share%20a%20sample%20or%20mockup%20for%20my%20business%20type%3F"
+            href="https://wa.me/919342331802?text=Hello%20MJ%20Digital%20Studio!%20Can%20you%20share%20a%20sample%20or%20mockup%20for%20my%20business%20type%3F"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm font-bold text-indigo-600 hover:text-indigo-800 underline underline-offset-4 transition-colors"
           >
-            <span>Request a Custom Concept On WhatsApp (7305431802)</span>
+            <span>Request a Custom Concept On WhatsApp (9342331802)</span>
             <ArrowUpRight className="w-4 h-4" />
           </a>
         </div>

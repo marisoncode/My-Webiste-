@@ -55,7 +55,7 @@ export default function ScrollToTopRing() {
           cy="28"
           r={radius}
           fill="none"
-          stroke="#16B83B"
+          stroke="#25A727"
           strokeWidth="3.5"
           strokeLinecap="round"
           strokeDasharray={circumference}

@@ -19,7 +19,7 @@ import { soundFx } from '../utils/soundEffects';
 const THEME_SWATCHES = [
   { name: 'Red', bg: 'bg-red-600', text: 'text-red-600 dark:text-red-400', pill: 'bg-red-50 dark:bg-red-950 border-red-200 dark:border-red-800 text-red-700 dark:text-red-300', dot: 'bg-red-600' },
   { name: 'Green', bg: 'bg-emerald-600', text: 'text-emerald-600 dark:text-emerald-400', pill: 'bg-emerald-50 dark:bg-emerald-950 border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300', dot: 'bg-emerald-600' },
-  { name: 'Sky Blue', bg: 'bg-sky-500', text: 'text-sky-600 dark:text-sky-400', pill: 'bg-sky-50 dark:bg-sky-950 border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300', dot: 'bg-sky-500' },
+  { name: 'Sky Blue', bg: 'bg-teal-500', text: 'text-teal-600 dark:text-teal-400', pill: 'bg-teal-50 dark:bg-teal-950 border-teal-200 dark:border-teal-800 text-teal-700 dark:text-teal-300', dot: 'bg-teal-500' },
   { name: 'Orange', bg: 'bg-orange-500', text: 'text-orange-600 dark:text-orange-400', pill: 'bg-orange-50 dark:bg-orange-950 border-orange-200 dark:border-orange-800 text-orange-700 dark:text-orange-300', dot: 'bg-orange-500' },
   { name: 'Black', bg: 'bg-zinc-950 dark:bg-zinc-700', text: 'text-zinc-950 dark:text-zinc-200', pill: 'bg-zinc-100 dark:bg-zinc-800 border-zinc-300 dark:border-zinc-700 text-zinc-900 dark:text-zinc-200', dot: 'bg-zinc-950 dark:bg-zinc-300' }
 ];
@@ -136,7 +136,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                   soundFx.playClick();
                   setActiveTab('design');
                 }}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all ${
+                className={`px-3.5 py-1.5 rounded-full text-[13px] font-bold flex items-center gap-1.5 transition-all ${
                   activeTab === 'design'
                     ? 'bg-white dark:bg-zinc-950 text-zinc-950 dark:text-white shadow-xs'
                     : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
@@ -151,7 +151,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                   soundFx.playClick();
                   setActiveTab('seo');
                 }}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all ${
+                className={`px-3.5 py-1.5 rounded-full text-[13px] font-bold flex items-center gap-1.5 transition-all ${
                   activeTab === 'seo'
                     ? 'bg-white dark:bg-zinc-950 text-zinc-950 dark:text-white shadow-xs'
                     : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
@@ -178,7 +178,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                   {/* Controls Row */}
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <span className="text-[11px] font-extrabold uppercase tracking-wider text-zinc-700 dark:text-zinc-300">Theme:</span>
+                      <span className="text-[13px] font-extrabold uppercase tracking-wider text-zinc-700 dark:text-zinc-300">Theme:</span>
                       {THEME_SWATCHES.map((s, idx) => (
                         <button
                           key={s.name}
@@ -209,7 +209,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                             }}
                             title={`${dev.label} (${dev.badge})`}
                             aria-label={`${dev.label} preview`}
-                            className={`px-2 py-1 rounded-md text-[10px] font-bold flex items-center gap-1 transition-colors ${
+                            className={`px-2 py-1 rounded-md text-[13px] font-bold flex items-center gap-1 transition-colors ${
                               active
                                 ? 'bg-white dark:bg-zinc-950 text-zinc-950 dark:text-white shadow-xs'
                                 : 'text-zinc-600 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white'
@@ -229,7 +229,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                       className={`bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-sm p-3.5 sm:p-4 transition-all duration-500 flex flex-col justify-between h-full ${currentDevice.widthClass}`}
                     >
                       <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className={`px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold border transition-colors whitespace-nowrap ${swatch.pill}`}>
+                        <span className={`px-2 py-0.5 rounded-full text-[13px] sm:text-[13px] font-bold border transition-colors whitespace-nowrap ${swatch.pill}`}>
                           ✦ {swatch.name} • {currentDevice.badge}
                         </span>
                         <div className="flex gap-1 shrink-0">
@@ -246,16 +246,16 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                             <>Crafted to <span className={swatch.text}>Convert</span> Visitors.</>
                           )}
                         </div>
-                        <p className="text-[11px] sm:text-sm text-zinc-700 dark:text-zinc-300 leading-snug font-medium">
+                        <p className="text-[14px] sm:text-[15px] text-zinc-700 dark:text-zinc-300 leading-snug font-medium">
                           {isAcademy
                             ? 'HTML, CSS, JavaScript, React & MERN Stack taught live online.'
                             : 'Bespoke React UI + mobile-first layout engineered for instant trust.'}
                         </p>
                         <div className="pt-1 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                          <span className={`px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold text-white whitespace-nowrap ${swatch.bg}`}>
+                          <span className={`px-3 py-1 rounded-full text-[13px] sm:text-[13px] font-bold text-white whitespace-nowrap ${swatch.bg}`}>
                             {isAcademy ? 'Join Live Batch' : 'Get Started'}
                           </span>
-                          <span className="px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-bold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 whitespace-nowrap">
+                          <span className="px-3 py-1 rounded-full text-[13px] sm:text-[13px] font-bold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 whitespace-nowrap">
                             {isAcademy ? 'View Syllabus' : 'View Work'}
                           </span>
                         </div>
@@ -263,12 +263,12 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
 
                       <div className="grid grid-cols-2 gap-2 pt-2 border-t border-zinc-200 dark:border-zinc-800 mt-2">
                         <div className="p-1.5 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
-                          <div className="text-[11px] sm:text-xs font-black text-zinc-950 dark:text-white">{isAcademy ? '100%' : '0.6s'}</div>
-                          <div className="text-[9px] sm:text-[10px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Live Online' : 'Fast Load'}</div>
+                          <div className="text-[13px] sm:text-[13px] font-black text-zinc-950 dark:text-white">{isAcademy ? '100%' : '0.6s'}</div>
+                          <div className="text-[13px] sm:text-[13px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Live Online' : 'Fast Load'}</div>
                         </div>
                         <div className="p-1.5 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
-                          <div className="text-[11px] sm:text-xs font-black text-zinc-950 dark:text-white">{isAcademy ? '1-on-1' : '100%'}</div>
-                          <div className="text-[9px] sm:text-[10px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Doubt Clear' : 'Mobile Ready'}</div>
+                          <div className="text-[13px] sm:text-[13px] font-black text-zinc-950 dark:text-white">{isAcademy ? '1-on-1' : '100%'}</div>
+                          <div className="text-[13px] sm:text-[13px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Doubt Clear' : 'Mobile Ready'}</div>
                         </div>
                       </div>
                     </div>
@@ -285,17 +285,17 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                 >
                   {/* Google Search Result Preview */}
                   <div className="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 space-y-1.5">
-                    <div className="flex items-center gap-2 text-xs text-zinc-600 dark:text-zinc-400 font-medium">
+                    <div className="flex items-center gap-2 text-[13px] text-zinc-600 dark:text-zinc-400 font-medium">
                       <Globe className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
                       <span>https://helloworldstudio.in</span>
-                      <span className="ml-auto px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 font-bold text-[10px]">
+                      <span className="ml-auto px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 font-bold text-[13px]">
                         #1 Rank Ready
                       </span>
                     </div>
-                    <div className="text-sm sm:text-base font-bold text-[#06383B] dark:text-[#16B83B] leading-snug">
+                    <div className="text-sm sm:text-base font-bold text-[#07292B] dark:text-[#25A727] leading-snug">
                       Hello World Studio | Custom Web Design & SEO
                     </div>
-                    <p className="text-xs text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium">
+                    <p className="text-[14px] text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium">
                       Fast, responsive React websites & high-converting landing pages engineered for Google Search rankings.
                     </p>
                   </div>
@@ -317,7 +317,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                             <MetricIcon className="w-4 h-4" />
                           </div>
                           <div className="text-xl font-black text-zinc-950 dark:text-white font-display">{metric.score}</div>
-                          <div className="text-[10px] font-bold text-zinc-600 dark:text-zinc-400 uppercase tracking-wider">{metric.label}</div>
+                          <div className="text-[13px] font-bold text-zinc-600 dark:text-zinc-400 uppercase tracking-wider">{metric.label}</div>
                         </div>
                       );
                     })}
@@ -327,7 +327,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                   <button
                     type="button"
                     onClick={runSeoAudit}
-                    className="w-full py-2.5 rounded-xl bg-zinc-900 hover:bg-teal-600 dark:bg-teal-600 dark:hover:bg-teal-500 text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
+                    className="w-full py-2.5 rounded-xl bg-zinc-900 hover:bg-teal-600 dark:bg-teal-600 dark:hover:bg-teal-500 text-white text-[13px] font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
                   >
                     <RefreshCw className={`w-3.5 h-3.5 ${auditing ? 'animate-spin' : ''}`} />
                     <span>{auditing ? 'Running SEO & Speed Audit...' : 'Run Live SEO & Speed Check'}</span>
@@ -338,7 +338,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
           </div>
 
           {/* Bottom Status Bar */}
-          <div className="pt-3 border-t border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between text-[11px] font-semibold text-zinc-600 dark:text-zinc-300">
+          <div className="pt-3 border-t border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between text-[13px] font-semibold text-zinc-600 dark:text-zinc-300">
             <span className="flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
               3D Interactive Design & SEO Studio
@@ -360,8 +360,8 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
             <Zap className="w-4 h-4" />
           </span>
           <div>
-            <div className="text-[11px] font-black text-zinc-950 dark:text-white leading-none">99 / 100</div>
-            <div className="text-[9px] font-bold text-zinc-600 dark:text-zinc-400 uppercase tracking-wider mt-0.5">Core Vitals</div>
+            <div className="text-[13px] font-black text-zinc-950 dark:text-white leading-none">99 / 100</div>
+            <div className="text-[13px] font-bold text-zinc-600 dark:text-zinc-400 uppercase tracking-wider mt-0.5">Core Vitals</div>
           </div>
         </motion.div>
 
@@ -373,7 +373,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
           className="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-zinc-900 dark:bg-teal-600 text-white border border-zinc-800 dark:border-teal-500 shadow-lg absolute -bottom-4 -right-4 z-40 pointer-events-none"
         >
           <TrendingUp className="w-4 h-4 text-teal-400 dark:text-white" />
-          <span className="text-xs font-black tracking-wide">#1 SEO Ready</span>
+          <span className="text-[13px] font-black tracking-wide">#1 SEO Ready</span>
         </motion.div>
       </motion.div>
     </div>

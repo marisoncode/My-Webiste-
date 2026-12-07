@@ -56,7 +56,7 @@ export default function WhyChooseUs() {
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-teal-800 dark:text-teal-300 text-xs sm:text-sm font-bold uppercase tracking-wider mb-5 shadow-xs"
+            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 text-teal-800 dark:text-teal-300 text-[14px] sm:text-[15px] font-bold uppercase tracking-wider mb-5 shadow-xs"
           >
             <Sparkles className="w-4 h-4 text-teal-600 dark:text-teal-400" />
             Why Choose Hello World Studio? ✦
@@ -67,10 +67,10 @@ export default function WhyChooseUs() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-black text-zinc-950 dark:text-white tracking-tight leading-[1.12] font-display"
+            className="text-[36px] md:text-[52px] font-extrabold text-zinc-950 dark:text-white tracking-tight leading-[1.12] font-display"
           >
             Digital Solutions Designed to <br />
-            <span className="text-[#16B83B]">
+            <span className="text-[#25A727]">
               Make an Impact.
             </span>
           </motion.h2>
@@ -189,7 +189,7 @@ export default function WhyChooseUs() {
                     {/* Inner Breathing Ring */}
                     <div className="absolute inset-2.5 rounded-full border border-zinc-100 dark:border-zinc-800/80 pointer-events-none" />
 
-                    <span className="text-[11px] font-mono font-black text-teal-600 dark:text-teal-400 mb-2">
+                    <span className="text-[13px] font-mono font-black text-teal-600 dark:text-teal-400 mb-2">
                       0{idx + 1}
                     </span>
 
@@ -197,11 +197,11 @@ export default function WhyChooseUs() {
                       <Icon className="w-6 h-6" />
                     </div>
 
-                    <h3 className="text-base sm:text-lg font-black text-zinc-950 dark:text-white font-display group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors leading-snug max-w-[150px]">
+                    <h3 className="text-[16px] sm:text-[17px] font-black text-zinc-950 dark:text-white font-display group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors leading-snug max-w-[150px]">
                       {pillar.title}
                     </h3>
 
-                    <span className="text-[11px] font-bold text-zinc-500 dark:text-zinc-400 mt-1.5 uppercase tracking-wider">
+                    <span className="text-[13px] font-bold text-zinc-500 dark:text-zinc-400 mt-1.5 uppercase tracking-wider">
                       {pillar.sub}
                     </span>
                   </motion.div>
@@ -220,14 +220,14 @@ export default function WhyChooseUs() {
           className="mt-20 pt-10 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-center gap-5 text-center"
         >
           <a
-            href="https://wa.me/917305431802?text=Hello%20MJ%20Web%20Design%20Studio!%20I'd%20like%20to%20know%20more%20about%20your%20website%20packages%20starting%20at%20Rs%20999."
+            href="https://wa.me/919342331802?text=Hello%20MJ%20Web%20Design%20Studio!%20I'd%20like%20to%20know%20more%20about%20your%20website%20packages%20starting%20at%20Rs%20999."
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => soundFx.playWaterSplash()}
             className="px-9 py-4 rounded-full bg-teal-600 hover:bg-teal-700 text-white font-black text-sm uppercase tracking-wider shadow-sm flex items-center gap-2.5 hover:scale-105 active:scale-95 transition-all"
           >
             <MessageCircle className="w-5 h-5 text-white" />
-            <span>Chat With Founder on WhatsApp (+91 73054 31802)</span>
+            <span>Chat With Founder on WhatsApp (+91 93423 31802)</span>
             <ArrowRight className="w-4 h-4" />
           </a>
 

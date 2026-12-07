@@ -201,7 +201,7 @@ export default function WaterDropCursor() {
           <div 
             className="w-full h-full rounded-full border border-cyan-200/90 shadow-[0_2px_8px_rgba(139, 226, 63,0.7)] relative overflow-hidden"
             style={{
-              background: 'radial-gradient(circle at 35% 30%, #ffffff 0%, #8BE23F 50%, #8BE23F 90%, #087B43 100%)',
+              background: 'radial-gradient(circle at 35% 30%, #ffffff 0%, #3ec740 50%, #3ec740 90%, #19A12B 100%)',
               boxShadow: '0 2px 6px rgba(139, 226, 63,0.6), inset 0 1px 2px rgba(255,255,255,0.9)'
             }}
           >
@@ -247,8 +247,8 @@ export default function WaterDropCursor() {
           </div>
 
           {/* High-Contrast Perfectly Readable Word Badge Below (Faces Forward, Never Inwards!) */}
-          <div className="px-3.5 py-1.5 rounded-full bg-[#06383B]/95 text-white border-2 border-cyan-400/70 text-xs font-black tracking-wide shadow-xl whitespace-nowrap flex items-center gap-1.5 backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#8BE23F]" />
+          <div className="px-3.5 py-1.5 rounded-full bg-[#07292B]/95 text-white border-2 border-cyan-400/70 text-xs font-black tracking-wide shadow-xl whitespace-nowrap flex items-center gap-1.5 backdrop-blur-md">
+            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_#3ec740]" />
             <span className="text-cyan-200">{item.label}</span>
           </div>
         </motion.div>
@@ -293,7 +293,7 @@ export default function WaterDropCursor() {
           <div className="absolute bottom-1 right-1.5 w-1 h-1 rounded-full bg-white/70" />
 
           {/* Micro Happy Smiley Reflection inside the Water Droplet */}
-          <div className={`text-[10px] select-none opacity-85 transition-transform duration-150 ${isClicking ? 'scale-125' : 'scale-100'}`}>
+          <div className={`text-xs select-none opacity-85 transition-transform duration-150 ${isClicking ? 'scale-125' : 'scale-100'}`}>
             {isClicking ? '😉' : '💧'}
           </div>
         </div>

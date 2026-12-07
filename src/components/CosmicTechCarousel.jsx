@@ -249,7 +249,7 @@ export default function CosmicTechCarousel() {
                     : 'bg-white border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50'
                 }`}
               >
-                <div className={`w-4 h-4 rounded-full bg-gradient-to-r ${mode.color} flex items-center justify-center text-white text-[9px]`}>
+                <div className={`w-4 h-4 rounded-full bg-gradient-to-r ${mode.color} flex items-center justify-center text-white text-xs`}>
                   •
                 </div>
                 <span>{mode.name}</span>
@@ -313,14 +313,14 @@ export default function CosmicTechCarousel() {
                   {/* Action CTA for this device */}
                   <div className="pt-4 flex flex-col sm:flex-row items-center gap-3">
                     <a
-                      href={`https://wa.me/917305431802?text=Hello%20M%20Studio!%20I'm%20interested%20in%20a%20website%20optimized%20for%20${encodeURIComponent(slide.device)}.`}
+                      href={`https://wa.me/919342331802?text=Hello%20M%20Studio!%20I'm%20interested%20in%20a%20website%20optimized%20for%20${encodeURIComponent(slide.device)}.`}
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => soundFx.playPop()}
                       className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition-transform hover:scale-[1.02]"
                     >
                       <MessageCircle className="w-4 h-4" />
-                      <span>Inquire on WhatsApp (7305431802)</span>
+                      <span>Inquire on WhatsApp (9342331802)</span>
                     </a>
 
                     <span className="text-xs text-slate-500 font-medium">
@@ -334,14 +334,14 @@ export default function CosmicTechCarousel() {
                   <div className="relative rounded-2xl overflow-hidden border-2 border-slate-200 bg-slate-950 shadow-2xl group aspect-[16/11]">
                     
                     {/* Simulated OS Top Bar */}
-                    <div className="px-3 py-2 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-[11px] text-slate-300 font-mono">
+                    <div className="px-3 py-2 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-xs text-slate-300 font-mono">
                       <div className="flex items-center gap-1.5">
                         <div className="w-2.5 h-2.5 rounded-full bg-rose-500" />
                         <div className="w-2.5 h-2.5 rounded-full bg-amber-500" />
                         <div className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-                        <span className="ml-2 text-slate-400 font-sans text-[10px]">{slide.device}</span>
+                        <span className="ml-2 text-slate-400 font-sans text-xs">{slide.device}</span>
                       </div>
-                      <span className="px-2 py-0.5 rounded bg-white/10 text-[10px] font-sans font-bold text-emerald-400">
+                      <span className="px-2 py-0.5 rounded bg-white/10 text-xs font-sans font-bold text-emerald-400">
                         {slide.badge}
                       </span>
                     </div>
@@ -361,7 +361,7 @@ export default function CosmicTechCarousel() {
                           <Globe className="w-3.5 h-3.5 text-indigo-600" />
                           <span>mstudio.agency • 100% Responsive</span>
                         </div>
-                        <span className="px-2.5 py-1 rounded-lg bg-emerald-500 text-white text-[10px] font-bold">
+                        <span className="px-2.5 py-1 rounded-lg bg-emerald-500 text-white text-xs font-bold">
                           Sub-Second 4G
                         </span>
                       </div>

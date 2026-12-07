@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { 
   ArrowUp, 
   Github, 
@@ -9,68 +9,47 @@ import {
   Mail, 
   MapPin, 
   PhoneCall,
-  Clock,
   ArrowRight
 } from 'lucide-react';
 import { soundFx } from '../utils/soundEffects';
 
 export default function Footer({ onNavigate }) {
-  const [istTime, setIstTime] = useState('');
-
-  // Live IST (India Standard Time) Clock
-  useEffect(() => {
-    const updateTime = () => {
-      const now = new Date();
-      const options = { 
-        timeZone: 'Asia/Kolkata', 
-        hour: '2-digit', 
-        minute: '2-digit', 
-        second: '2-digit', 
-        hour12: true 
-      };
-      setIstTime(now.toLocaleTimeString('en-US', options));
-    };
-    updateTime();
-    const timer = setInterval(updateTime, 1000);
-    return () => clearInterval(timer);
-  }, []);
-
   const scrollToTop = () => {
     soundFx.playWaterSplash();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
-    <footer className="relative bg-brand-dark text-white overflow-hidden pt-12 sm:pt-16 pb-8 sm:pb-12 select-none border-t border-[#0B292D]">
+    <footer className="relative bg-brand-dark text-white overflow-hidden pt-12 sm:pt-16 pb-8 sm:pb-12 select-none border-t border-[#07292B]">
       
       {/* Subtle Brand Ambient Glows */}
-      <div className="hidden sm:block absolute top-0 left-1/4 w-[600px] h-[400px] rounded-full bg-[#16B83B]/10 blur-[140px] pointer-events-none" />
-      <div className="hidden sm:block absolute bottom-0 right-1/4 w-[700px] h-[500px] rounded-full bg-[#16B83B]/10 blur-[150px] pointer-events-none" />
+      <div className="hidden sm:block absolute top-0 left-1/4 w-[600px] h-[400px] rounded-full bg-[#25A727]/10 blur-[140px] pointer-events-none" />
+      <div className="hidden sm:block absolute bottom-0 right-1/4 w-[700px] h-[500px] rounded-full bg-[#25A727]/10 blur-[150px] pointer-events-none" />
 
       <div className="max-w-[1536px] mx-auto px-4 sm:px-10 lg:px-14 xl:px-20 relative z-10">
 
         {/* 4-Column Architectural Grid - Fully Responsive across Mobile, Tablet & Desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-8 pb-10 sm:pb-14 border-b border-[#0B292D]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-8 pb-10 sm:pb-14 border-b border-[#07292B]">
           
           {/* Column 1 (4 cols): Brand Logo, Tagline, Description & Social Icons */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-6">
             <div className="flex items-center gap-4 text-left">
               <img
-                src="/helloworld-icon.png"
+                src="/helloworld-logo.jpg"
                 alt="Hello World Studio Logo"
-                className="h-16 sm:h-20 w-auto rounded-2xl object-contain bg-white p-1.5 shrink-0"
+                className="h-16 w-16 sm:h-20 sm:w-20 rounded-full object-cover bg-white p-0.5 shrink-0"
               />
               <div className="flex flex-col">
                 <span className="text-2xl sm:text-3xl font-black tracking-tight text-white font-display leading-tight">
                   Hello World Studio
                 </span>
-                <span className="text-xs sm:text-sm font-bold text-[#16B83B] tracking-wider mt-1">
+                <span className="text-[14px] sm:text-[15px] font-bold text-[#25A727] tracking-wider mt-1">
                   Learn it. Build it. Launch it.
                 </span>
               </div>
             </div>
 
-            <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal max-w-sm">
+            <p className="text-[14px] sm:text-[15px] text-slate-300 leading-relaxed font-normal max-w-sm">
               We design and develop extraordinary digital experiences that help businesses grow, stand out and succeed online. Handcrafted with React & Three.js starting at just ₹999.
             </p>
 
@@ -134,7 +113,7 @@ export default function Footer({ onNavigate }) {
             <h4 className="text-sm sm:text-base font-black uppercase tracking-wider text-white font-display">
               Quick Links
             </h4>
-            <ul className="space-y-3 text-sm sm:text-base text-slate-300 font-medium">
+            <ul className="space-y-3 text-[14px] sm:text-[15px] text-slate-300 font-medium">
               <li>
                 <a 
                   href="#" 
@@ -144,7 +123,7 @@ export default function Footer({ onNavigate }) {
                     if (onNavigate) onNavigate('home');
                     else window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
+                  className="hover:text-[#25A727] transition-colors inline-block py-1"
                 >
                   Home
                 </a>
@@ -157,7 +136,7 @@ export default function Footer({ onNavigate }) {
                     soundFx.playClick();
                     if (onNavigate) onNavigate('studio');
                   }}
-                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
+                  className="hover:text-[#25A727] transition-colors inline-block py-1"
                 >
                   Web Studio
                 </a>
@@ -170,7 +149,7 @@ export default function Footer({ onNavigate }) {
                     soundFx.playClick();
                     if (onNavigate) onNavigate('academy');
                   }}
-                  className="hover:text-[#16B83B] transition-colors inline-block py-1"
+                  className="hover:text-[#25A727] transition-colors inline-block py-1"
                 >
                   Online Academy
                 </a>
@@ -190,15 +169,11 @@ export default function Footer({ onNavigate }) {
               </li>
               <li>
                 <a 
-                  href="#contact" 
+                  href="#/contact" 
                   onClick={(e) => {
                     e.preventDefault();
                     soundFx.playClick();
-                    if (onNavigate) {
-                      onNavigate('home', '#contact');
-                    } else {
-                      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-                    }
+                    if (onNavigate) onNavigate('contact');
                   }}
                   className="hover:text-teal-400 transition-colors inline-block py-1"
                 >
@@ -213,7 +188,7 @@ export default function Footer({ onNavigate }) {
             <h4 className="text-sm sm:text-base font-black uppercase tracking-wider text-white font-display">
               Our Services
             </h4>
-            <ul className="space-y-3 text-sm sm:text-base text-slate-300 font-medium">
+            <ul className="space-y-3 text-[14px] sm:text-[15px] text-slate-300 font-medium">
               <li>
                 <a 
                   href="#services" 
@@ -237,7 +212,7 @@ export default function Footer({ onNavigate }) {
                   }}
                   className="hover:text-cyan-300 transition-colors inline-block py-1"
                 >
-                  Web Development (React 18)
+                  Web Development
                 </a>
               </li>
               <li>
@@ -289,19 +264,19 @@ export default function Footer({ onNavigate }) {
             </h4>
             <ul className="space-y-3 text-sm text-zinc-200 font-medium">
               <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#16B83B] shrink-0" />
-                <a href="mailto:helloworldstudiacademy@gmail.com" className="text-xs sm:text-sm hover:text-[#16B83B] transition-colors whitespace-nowrap">
-                  helloworldstudiocademy@gmail.com
+                <Mail className="w-4 h-4 text-[#25A727] shrink-0" />
+                <a href="mailto:helloworldstudioacademy@gmail.com" className="text-[14px] sm:text-[15px] hover:text-[#25A727] transition-colors break-all sm:break-normal">
+                  helloworldstudioacademy@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <PhoneCall className="w-4 h-4 text-[#16B83B] shrink-0" />
-                <a href="https://wa.me/917305431802" target="_blank" rel="noopener noreferrer" className="hover:text-[#16B83B] transition-colors font-bold text-[#16B83B]">
-                  +91 73054 31802
+                <PhoneCall className="w-4 h-4 text-[#25A727] shrink-0" />
+                <a href="https://wa.me/919342331802" target="_blank" rel="noopener noreferrer" className="hover:text-[#25A727] transition-colors font-bold text-[#25A727]">
+                  +91 93423 31802
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#16B83B] shrink-0" />
+                <MapPin className="w-4 h-4 text-[#25A727] shrink-0" />
                 <span>Puducherry, India</span>
               </li>
             </ul>
@@ -313,32 +288,13 @@ export default function Footer({ onNavigate }) {
                   Something Amazing Together.
                 </span>
               </h3>
-
-              <a
-                href="https://wa.me/917305431802?text=Hello%20MJ%20Digital%20Studio!%20Let's%20build%20something%20amazing%20together%20starting%20at%20Rs%20999."
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => soundFx.playWaterSplash()}
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-gradient text-white font-black text-xs sm:text-sm uppercase tracking-wider transition-all hover:-translate-y-0.5 hover:scale-105 active:scale-95 shadow-lg shadow-[#16B83B]/20"
-              >
-                <span>Start Project (Rs 999)</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
             </div>
-
-            {/* Live IST indicator */}
-            {istTime && (
-              <div className="inline-flex items-center gap-2 text-xs sm:text-sm text-zinc-300 font-mono pt-1">
-                <Clock className="w-4 h-4 text-teal-400" />
-                <span>IST (India): {istTime}</span>
-              </div>
-            )}
           </div>
 
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400 font-medium">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] sm:text-[15px] text-slate-400 font-medium">
           <div>
             © 2026 Hello World Studio. All rights reserved. Handcrafted with React.
           </div>

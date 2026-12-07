@@ -12,30 +12,30 @@ export const vibes = [
   {
     id: 'indigo',
     name: 'Electric Indigo',
-    primary: '#16B83B',
+    primary: '#25A727',
     glow: 'rgba(22, 184, 59, 0.08)',
-    dotColor: '#16B83B'
+    dotColor: '#25A727'
   },
   {
     id: 'emerald',
     name: 'Emerald Mint',
-    primary: '#16B83B',
+    primary: '#25A727',
     glow: 'rgba(16, 185, 129, 0.08)',
-    dotColor: '#16B83B'
+    dotColor: '#25A727'
   },
   {
     id: 'cyan',
     name: 'Ocean Cyan',
-    primary: '#087B43',
+    primary: '#19A12B',
     glow: 'rgba(6, 182, 212, 0.08)',
-    dotColor: '#087B43'
+    dotColor: '#19A12B'
   },
   {
     id: 'purple',
     name: 'Royal Purple',
-    primary: '#087B43',
+    primary: '#19A12B',
     glow: 'rgba(147, 51, 234, 0.08)',
-    dotColor: '#087B43'
+    dotColor: '#19A12B'
   }
 ];
 
@@ -98,7 +98,7 @@ export default function VibeSwitcher({ currentVibe, onSelectVibe }) {
               transition={{ duration: 0.2 }}
               className="absolute bottom-14 left-0 w-52 rounded-2xl bg-white border border-slate-200 p-2 shadow-2xl"
             >
-              <div className="px-3 py-2 text-[10px] uppercase font-bold tracking-wider text-slate-400 border-b border-slate-100 mb-1">
+              <div className="px-3 py-2 text-xs uppercase font-bold tracking-wider text-slate-400 border-b border-slate-100 mb-1">
                 Select Accent Palette
               </div>
               {vibes.map((v) => {

@@ -60,11 +60,11 @@ export default function QuickCommandPalette({ isOpen, onClose, darkMode, onToggl
       action: () => { onToggleDark(); onClose(); }
     },
     {
-      label: copied ? 'Copied +91 73054 31802!' : 'Copy Studio WhatsApp Number (+91 73054 31802)',
+      label: copied ? 'Copied +91 93423 31802!' : 'Copy Studio WhatsApp Number (+91 93423 31802)',
       tag: 'Copy',
       icon: copied ? Check : Copy,
       action: () => {
-        navigator.clipboard?.writeText('+91 73054 31802');
+        navigator.clipboard?.writeText('+91 93423 31802');
         setCopied(true);
         soundFx.playChime();
         setTimeout(() => setCopied(false), 1800);
@@ -75,7 +75,7 @@ export default function QuickCommandPalette({ isOpen, onClose, darkMode, onToggl
       tag: 'External',
       icon: MessageCircle,
       action: () => {
-        window.open('https://wa.me/917305431802?text=Hi%20MJ%20Digital%20Studio!%20I%20would%20like%20to%20start%20a%20project.', '_blank', 'noopener,noreferrer');
+        window.open('https://wa.me/919342331802?text=Hi%20MJ%20Digital%20Studio!%20I%20would%20like%20to%20start%20a%20project.', '_blank', 'noopener,noreferrer');
         onClose();
       }
     }
@@ -143,7 +143,7 @@ export default function QuickCommandPalette({ isOpen, onClose, darkMode, onToggl
                         <Icon className="w-4 h-4 text-teal-600 dark:text-teal-400 shrink-0" />
                         <span>{item.label}</span>
                       </span>
-                      <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-700">
+                      <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-700">
                         {item.tag}
                       </span>
                     </button>

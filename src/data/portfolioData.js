@@ -7,7 +7,7 @@ export const portfolioProjects = [
     tagline: "High-impact enterprise web platform with interactive analytics and client portal",
     description: "A prestigious corporate digital platform built for growth. Features dynamic financial charts, executive bios, case studies, and automated lead capture.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
-    previewBg: "from-blue-900/20 via-sky-900/10 to-slate-900",
+    previewBg: "from-blue-900/20 via-teal-900/10 to-slate-900",
     accentColor: "blue",
     stats: {
       metric1: { label: "Inquiries", value: "+210%" },

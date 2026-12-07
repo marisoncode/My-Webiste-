@@ -28,8 +28,8 @@ export default function MajesticLogo({
   };
 
   const taglineSizes = {
-    sm: "text-[8px]",
-    md: "text-[9px] sm:text-[10px]",
+    sm: "text-xs",
+    md: "text-xs sm:text-xs",
     lg: "text-xs",
     xl: "text-sm"
   };
@@ -77,20 +77,20 @@ export default function MajesticLogo({
         >
           <defs>
             <linearGradient id="mGrad" x1="15%" y1="0%" x2="85%" y2="100%">
-              <stop offset="0%" stopColor="#8BE23F" />
-              <stop offset="50%" stopColor="#16B83B" />
-              <stop offset="100%" stopColor="#087B43" />
+              <stop offset="0%" stopColor="#3ec740" />
+              <stop offset="50%" stopColor="#25A727" />
+              <stop offset="100%" stopColor="#19A12B" />
             </linearGradient>
 
             <linearGradient id="jGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#087B43" />
-              <stop offset="45%" stopColor="#16B83B" />
-              <stop offset="100%" stopColor="#16B83B" />
+              <stop offset="0%" stopColor="#19A12B" />
+              <stop offset="45%" stopColor="#25A727" />
+              <stop offset="100%" stopColor="#25A727" />
             </linearGradient>
 
             <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#8BE23F" stopOpacity="0.9" />
-              <stop offset="60%" stopColor="#16B83B" stopOpacity="1" />
+              <stop offset="0%" stopColor="#3ec740" stopOpacity="0.9" />
+              <stop offset="60%" stopColor="#25A727" stopOpacity="1" />
               <stop offset="90%" stopColor="#ffffff" stopOpacity="1" />
               <stop offset="100%" stopColor="#ffffff" stopOpacity="1" />
             </linearGradient>

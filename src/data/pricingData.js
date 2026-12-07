@@ -77,7 +77,7 @@ export const pricingPackages = [
       "Award-winning level animations & interactive features",
       "Full SEO strategy: Schema markup, XML sitemaps, speed audit",
       "Multi-language & regional localization support",
-      "VIP priority direct WhatsApp support (+91 73054 31802)",
+      "VIP priority direct WhatsApp support (+91 93423 31802)",
       "60 days full warranty & monthly maintenance included"
     ],
     notIncluded: [],

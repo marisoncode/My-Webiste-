@@ -101,7 +101,7 @@ export default function ComparisonSlider() {
             </div>
 
             <div className="max-w-md my-auto pl-4">
-              <span className="text-[11px] font-mono tracking-widest uppercase text-indigo-700 font-bold">
+              <span className="text-xs font-mono tracking-widest uppercase text-indigo-700 font-bold">
                 Tailored Brand Identity
               </span>
               <h3 className="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-3 font-display">
@@ -114,11 +114,11 @@ export default function ComparisonSlider() {
               <div className="grid grid-cols-2 gap-3">
                 <div className="p-3 rounded-xl bg-white border border-indigo-100 shadow-sm">
                   <div className="text-xl font-black text-emerald-600 font-display">0.6s</div>
-                  <div className="text-[11px] text-slate-500 font-medium">Time to Interactive</div>
+                  <div className="text-xs text-slate-500 font-medium">Time to Interactive</div>
                 </div>
                 <div className="p-3 rounded-xl bg-white border border-indigo-100 shadow-sm">
                   <div className="text-xl font-black text-indigo-600 font-display">+240%</div>
-                  <div className="text-[11px] text-slate-500 font-medium">Visitor Conversion</div>
+                  <div className="text-xs text-slate-500 font-medium">Visitor Conversion</div>
                 </div>
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function ComparisonSlider() {
               </div>
 
               <div className="max-w-md my-auto">
-                <span className="text-[11px] font-mono tracking-widest uppercase text-slate-500 font-bold">
+                <span className="text-xs font-mono tracking-widest uppercase text-slate-500 font-bold">
                   Stock Template #4821
                 </span>
                 <h3 className="text-2xl sm:text-4xl font-extrabold text-slate-400 mt-2 mb-3 font-sans line-through decoration-rose-500 decoration-2">
@@ -160,11 +160,11 @@ export default function ComparisonSlider() {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="p-3 rounded-xl bg-white border border-slate-300 shadow-sm">
                     <div className="text-xl font-black text-rose-600">4.8s</div>
-                    <div className="text-[11px] text-slate-500">Sluggish Bloat Load</div>
+                    <div className="text-xs text-slate-500">Sluggish Bloat Load</div>
                   </div>
                   <div className="p-3 rounded-xl bg-white border border-slate-300 shadow-sm">
                     <div className="text-xl font-black text-rose-600">82%</div>
-                    <div className="text-[11px] text-slate-500">High Bounce Rate</div>
+                    <div className="text-xs text-slate-500">High Bounce Rate</div>
                   </div>
                 </div>
               </div>

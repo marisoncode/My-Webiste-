@@ -238,9 +238,9 @@ export default function Hero3DScene() {
     const particleColors = new Float32Array(particlesCount * 3);
 
     const glowTones = [
-      new THREE.Color('#8BE23F'),
-      new THREE.Color('#16B83B'),
-      new THREE.Color('#8BE23F'),
+      new THREE.Color('#3ec740'),
+      new THREE.Color('#25A727'),
+      new THREE.Color('#3ec740'),
       new THREE.Color('#ffffff')
     ];
 

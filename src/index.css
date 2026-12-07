@@ -3,24 +3,25 @@
 @tailwind utilities;
 
 :root {
-  --brand-teal: #06383B;
-  --brand-green: #16B83B;
-  --brand-lime: #8BE23F;
+  --brand-teal: #07292B;
+  --brand-green: #25A727;
+  --brand-lime: #3ec740;
   --brand-white: #FFFFFF;
   --brand-mint: #EAF7F0;
-  --brand-text: #0B292D;
+  --brand-text: #07292B;
   --brand-muted: #52686A;
   --brand-border: #CDE8D7;
-  --brand-gradient: linear-gradient(110deg, #06383B 0%, #087B43 55%, #16B83B 100%);
-  --brand-highlight-gradient: linear-gradient(110deg, #16B83B 0%, #8BE23F 100%);
+  --brand-gradient: linear-gradient(110deg, #07292B 0%, #19A12B 55%, #25A727 100%);
+  --brand-highlight-gradient: linear-gradient(110deg, #25A727 0%, #3ec740 100%);
   --brand-light-gradient: linear-gradient(110deg, #FFFFFF 0%, #EAF7F0 100%);
-  --brand-dark-gradient: linear-gradient(135deg, #06383B 0%, #0B292D 100%);
+  --brand-dark-gradient: linear-gradient(135deg, #07292B 0%, #07292B 100%);
 }
 
 @layer base {
   html {
     color-scheme: light;
     font-family: 'Poppins', system-ui, sans-serif;
+    overflow-x: hidden;
   }
 
   html.dark {

@@ -114,7 +114,7 @@ export default function CaseStudyModal({ project, onClose, onSelectService }) {
                 <div className="text-xl sm:text-2xl font-black text-emerald-600 font-display">
                   {project.stats.metric1.value}
                 </div>
-                <div className="text-[11px] sm:text-xs text-slate-600 font-medium">
+                <div className="text-xs sm:text-xs text-slate-600 font-medium">
                   {project.stats.metric1.label}
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function CaseStudyModal({ project, onClose, onSelectService }) {
                 <div className="text-xl sm:text-2xl font-black text-indigo-600 font-display">
                   {project.stats.metric2.value}
                 </div>
-                <div className="text-[11px] sm:text-xs text-slate-600 font-medium">
+                <div className="text-xs sm:text-xs text-slate-600 font-medium">
                   {project.stats.metric2.label}
                 </div>
               </div>
@@ -130,7 +130,7 @@ export default function CaseStudyModal({ project, onClose, onSelectService }) {
                 <div className="text-xl sm:text-2xl font-black text-cyan-600 font-display">
                   {project.stats.metric3.value}
                 </div>
-                <div className="text-[11px] sm:text-xs text-slate-600 font-medium">
+                <div className="text-xs sm:text-xs text-slate-600 font-medium">
                   {project.stats.metric3.label}
                 </div>
               </div>
@@ -203,13 +203,13 @@ export default function CaseStudyModal({ project, onClose, onSelectService }) {
               </div>
               <div className="flex items-center gap-3 w-full sm:w-auto">
                 <a
-                  href="https://wa.me/917305431802?text=Hi%20M%20Studio!%20I'm%20interested%20in%20a%20project%20like%20your%20case%20study."
+                  href="https://wa.me/919342331802?text=Hi%20M%20Studio!%20I'm%20interested%20in%20a%20project%20like%20your%20case%20study."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-1/2 sm:w-auto px-4 py-2.5 rounded-full bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs font-bold flex items-center justify-center gap-1.5"
                 >
                   <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>WhatsApp 7305431802</span>
+                  <span>WhatsApp 9342331802</span>
                 </a>
                 <button
                   onClick={handleStartSimilar}

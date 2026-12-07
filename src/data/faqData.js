@@ -5,7 +5,7 @@ export const faqs = [
   },
   {
     question: "How long will it take to build and launch my website?",
-    answer: "Most websites are ready in just 48 to 72 hours. We share a clear milestone preview on WhatsApp (+91 73054 31802) before going live so you always know what to expect."
+    answer: "Most websites are ready in just 48 to 72 hours. We share a clear milestone preview on WhatsApp (+91 93423 31802) before going live so you always know what to expect."
   },
   {
     question: "Do I need to buy domain and hosting myself?",
@@ -21,6 +21,6 @@ export const faqs = [
   },
   {
     question: "How do I get started?",
-    answer: "Just send a quick message on WhatsApp to +91 73054 31802 with your business name and what kind of website you're looking for. We will discuss your vision, share relevant examples, and begin your ₹999 website immediately."
+    answer: "Just send a quick message on WhatsApp to +91 93423 31802 with your business name and what kind of website you're looking for. We will discuss your vision, share relevant examples, and begin your ₹999 website immediately."
   }
 ];

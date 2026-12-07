@@ -55,7 +55,7 @@ export default function OceanicWave({
                     : "M-40,52 C170,124 350,0 560,68 C770,128 950,4 1160,72 C1325,120 1415,36 1480,62"
                 }
                 fill="none"
-                stroke="#16B83B"
+                stroke="#25A727"
                 strokeOpacity="0.25"
                 strokeWidth="2.5"
                 strokeLinecap="round"
@@ -68,7 +68,7 @@ export default function OceanicWave({
                     : "M-40,52 C170,124 350,0 560,68 C770,128 950,4 1160,72 C1325,120 1415,36 1480,62"
                 }
                 fill="none"
-                stroke="#16B83B"
+                stroke="#25A727"
                 strokeWidth="3.5"
                 strokeLinecap="round"
                 pathLength="100"

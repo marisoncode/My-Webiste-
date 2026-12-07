@@ -29,7 +29,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 dark:bg-teal-950 border border-teal-200 dark:border-teal-800 text-teal-900 dark:text-teal-300 text-xs sm:text-sm font-bold uppercase tracking-wider shadow-xs"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 dark:bg-teal-950 border border-teal-200 dark:border-teal-800 text-teal-900 dark:text-teal-300 text-[14px] sm:text-[15px] font-bold uppercase tracking-wider shadow-xs"
             >
               <Sparkles className="w-4 h-4 text-teal-600 dark:text-teal-400" />
               {isAcademy ? 'About Hello World Academy' : 'About Hello World Studio'}
@@ -45,12 +45,12 @@ export default function AboutSection({ siteMode = 'studio' }) {
               {isAcademy ? (
                 <>
                   Learn It. Build It. <br />
-                  <span className="text-[#16B83B]">Launch Your Skills.</span>
+                  <span className="text-[#25A727]">Launch Your Skills.</span>
                 </>
               ) : (
                 <>
                   More Than Just Websites. <br />
-                  <span className="text-[#16B83B]">We Create Digital Experiences.</span>
+                  <span className="text-[#25A727]">We Create Digital Experiences.</span>
                 </>
               )}
             </motion.h2>
@@ -60,7 +60,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed font-normal max-w-xl"
+              className="text-[16px] sm:text-[17px] text-zinc-600 dark:text-zinc-400 leading-relaxed font-normal max-w-xl"
             >
               {isAcademy
                 ? 'Our live online coding classes focus on practical coding from day one — covering Frontend, JavaScript, Python, React, MERN Stack, and Generative AI with real projects.'
@@ -81,7 +81,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
                   soundFx.playWaterSplash();
                   document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-brand-gradient hover:brightness-105 text-white font-black text-xs sm:text-sm uppercase tracking-wider shadow-xs transition-all group"
+                className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-teal-700 hover:bg-teal-600 hover:brightness-105 text-white font-black text-[14px] sm:text-[15px] uppercase tracking-wider shadow-xs transition-all group"
               >
                 <span>Know More</span>
                 <span className="text-teal-400 group-hover:text-white group-hover:translate-x-1 transition-transform">→</span>
@@ -112,7 +112,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
                 <div className="text-sm font-extrabold text-zinc-800 dark:text-zinc-200 mt-1">
                   {isAcademy ? 'Core Coding Tracks' : 'Projects Delivered'}
                 </div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
+                <div className="text-[13px] text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
                   {isAcademy ? 'JS, React, Python, AI' : 'India & Globally'}
                 </div>
               </div>
@@ -138,7 +138,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
                 <div className="text-sm font-extrabold text-zinc-800 dark:text-zinc-200 mt-1">
                   {isAcademy ? 'Live Online Classes' : 'Client Satisfaction'}
                 </div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
+                <div className="text-[13px] text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
                   {isAcademy ? 'Hands-On Coding' : '5-Star Reviews'}
                 </div>
               </div>
@@ -164,7 +164,7 @@ export default function AboutSection({ siteMode = 'studio' }) {
                 <div className="text-sm font-extrabold text-zinc-800 dark:text-zinc-200 mt-1">
                   {isAcademy ? 'Direct Mentorship' : 'Starts at Rs 999'}
                 </div>
-                <div className="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
+                <div className="text-[13px] text-zinc-500 dark:text-zinc-400 mt-0.5 font-medium">
                   {isAcademy ? 'Doubt Clearing' : 'Launch Offer'}
                 </div>
               </div>

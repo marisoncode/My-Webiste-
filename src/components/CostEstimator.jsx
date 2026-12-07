@@ -166,7 +166,7 @@ export default function CostEstimator({ onApplyEstimate }) {
                       }`}
                     >
                       <div>{p.label}</div>
-                      <div className="text-[10px] text-emerald-600 font-semibold mt-0.5">Included in ₹999</div>
+                      <div className="text-xs text-emerald-600 font-semibold mt-0.5">Included in ₹999</div>
                     </button>
                   );
                 })}
@@ -201,7 +201,7 @@ export default function CostEstimator({ onApplyEstimate }) {
                         </div>
                         <span className="text-xs font-semibold text-slate-800">{f.label}</span>
                       </div>
-                      <span className="text-[11px] font-mono font-bold text-emerald-600">Included in ₹999</span>
+                      <span className="text-xs font-mono font-bold text-emerald-600">Included in ₹999</span>
                     </div>
                   );
                 })}
@@ -215,7 +215,7 @@ export default function CostEstimator({ onApplyEstimate }) {
               <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
                 Live Scope Estimate
               </span>
-              <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold border border-emerald-200">
+              <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold border border-emerald-200">
                 Transparent in ₹ (INR)
               </span>
             </div>
@@ -257,16 +257,16 @@ export default function CostEstimator({ onApplyEstimate }) {
             </button>
 
             <a
-              href={`https://wa.me/917305431802?text=Hello%20M%20Studio!%20I%20used%20your%20cost%20calculator.%20My%20estimate%20is%20${encodeURIComponent(formatINR(totalPrice))}%20for%20${encodeURIComponent(typeObj.label)}.`}
+              href={`https://wa.me/919342331802?text=Hello%20M%20Studio!%20I%20used%20your%20cost%20calculator.%20My%20estimate%20is%20${encodeURIComponent(formatINR(totalPrice))}%20for%20${encodeURIComponent(typeObj.label)}.`}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-3 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-800 font-bold text-xs flex items-center justify-center gap-2 transition-colors"
             >
               <MessageCircle className="w-4 h-4 text-emerald-600" />
-              <span>Send This Estimate on WhatsApp (+91 73054 31802)</span>
+              <span>Send This Estimate on WhatsApp (+91 93423 31802)</span>
             </a>
 
-            <div className="mt-4 flex items-center gap-2 text-[11px] text-slate-500 justify-center">
+            <div className="mt-4 flex items-center gap-2 text-xs text-slate-500 justify-center">
               <Info className="w-3.5 h-3.5 text-slate-400" />
               <span>No commitment required. Final scope confirmed during consultation.</span>
             </div>

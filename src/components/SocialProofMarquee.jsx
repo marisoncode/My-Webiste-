@@ -86,16 +86,16 @@ const ACADEMY_CAPABILITIES = [
     icon: Palette
   },
   {
-    title: 'React 18 & Hooks',
-    tag: 'Frontend Pro',
-    desc: 'Component architecture and modern state management.',
+    title: 'React',
+    tag: 'UI Library',
+    desc: 'Component architecture, hooks, state, and single-page apps.',
     metric: 'Live Apps',
     icon: Zap
   },
   {
-    title: 'MERN Full Stack',
-    tag: 'Backend + DB',
-    desc: 'Node.js, Express APIs, and MongoDB database.',
+    title: 'Python Full Stack + FastAPI',
+    tag: 'Full Stack',
+    desc: 'Build fast Python APIs with FastAPI, databases, and modern UI.',
     metric: 'End-to-End',
     icon: Rocket
   },
@@ -107,9 +107,9 @@ const ACADEMY_CAPABILITIES = [
     icon: Search
   },
   {
-    title: 'Generative AI Apps',
-    tag: 'AI Skills',
-    desc: 'Build smart tools using LLMs and prompt workflows.',
+    title: 'Python Full Stack + Gen AI',
+    tag: 'AI Track',
+    desc: 'Build smart full-stack apps using Python, FastAPI, LLMs & Gen AI.',
     metric: 'Future Ready',
     icon: MessageCircle
   }
@@ -137,7 +137,7 @@ export default function SocialProofMarquee({ siteMode = 'studio' }) {
                   <div className="w-10 h-10 rounded-xl bg-teal-50 dark:bg-teal-950 border border-teal-200 dark:border-teal-800 text-teal-700 dark:text-teal-400 flex items-center justify-center">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="px-2.5 py-1 rounded-full bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-[10px] font-bold uppercase tracking-wider text-zinc-600 dark:text-zinc-300">
+                  <span className="px-2.5 py-1 rounded-full bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-[13px] font-bold uppercase tracking-wider text-zinc-600 dark:text-zinc-300">
                     {item.tag}
                   </span>
                 </div>
@@ -146,12 +146,12 @@ export default function SocialProofMarquee({ siteMode = 'studio' }) {
                   <h4 className="text-base font-black text-zinc-950 dark:text-white font-display mb-1.5 group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
                     {item.title}
                   </h4>
-                  <p className="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed line-clamp-2">
+                  <p className="text-[14px] text-zinc-600 dark:text-zinc-400 leading-relaxed line-clamp-2">
                     {item.desc}
                   </p>
                 </div>
 
-                <div className="pt-3 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-xs font-bold">
+                <div className="pt-3 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-[13px] font-bold">
                   <span className="text-teal-700 dark:text-teal-400">{item.metric}</span>
                 </div>
               </div>

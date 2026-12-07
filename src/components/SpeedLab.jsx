@@ -164,7 +164,7 @@ export default function SpeedLab() {
                   <div className="text-2xl font-black text-slate-900 font-mono mt-0.5">
                     {current.bundle}
                   </div>
-                  <div className="text-[10px] text-cyan-700 font-semibold">Brotli Compressed</div>
+                  <div className="text-xs text-cyan-700 font-semibold">Brotli Compressed</div>
                 </div>
               </div>
 
@@ -175,7 +175,7 @@ export default function SpeedLab() {
                   <div className="text-2xl font-extrabold text-emerald-600 font-display">
                     {current.fcp}
                   </div>
-                  <div className="text-[10px] text-slate-500 mt-1">&lt; 1.8s Target</div>
+                  <div className="text-xs text-slate-500 mt-1">&lt; 1.8s Target</div>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
@@ -183,7 +183,7 @@ export default function SpeedLab() {
                   <div className="text-2xl font-extrabold text-emerald-600 font-display">
                     {current.lcp}
                   </div>
-                  <div className="text-[10px] text-slate-500 mt-1">&lt; 2.5s Target</div>
+                  <div className="text-xs text-slate-500 mt-1">&lt; 2.5s Target</div>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
@@ -191,7 +191,7 @@ export default function SpeedLab() {
                   <div className="text-2xl font-extrabold text-indigo-600 font-display">
                     {current.cls}
                   </div>
-                  <div className="text-[10px] text-slate-500 mt-1">Zero visual shift</div>
+                  <div className="text-xs text-slate-500 mt-1">Zero visual shift</div>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
@@ -199,7 +199,7 @@ export default function SpeedLab() {
                   <div className="text-2xl font-extrabold text-cyan-600 font-display">
                     {current.fid}
                   </div>
-                  <div className="text-[10px] text-slate-500 mt-1">Instant touch response</div>
+                  <div className="text-xs text-slate-500 mt-1">Instant touch response</div>
                 </div>
               </div>
 
