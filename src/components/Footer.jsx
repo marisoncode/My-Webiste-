@@ -2,10 +2,7 @@ import React from 'react';
 import { 
   ArrowUp, 
   Github, 
-  Twitter, 
   Linkedin, 
-  Youtube, 
-  Instagram, 
   Mail, 
   MapPin, 
   PhoneCall,
@@ -66,7 +63,7 @@ export default function Footer({ onNavigate }) {
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="https://github.com"
+                href="https://github.com/marisoncode"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => soundFx.playPop()}
@@ -76,34 +73,20 @@ export default function Footer({ onNavigate }) {
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="https://youtube.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:helloworldstudioacademy@gmail.com"
                 onClick={() => soundFx.playPop()}
-                className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-cyan-400 text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
-                aria-label="YouTube"
+                className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-[#25A727] text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
+                aria-label="Email Hello World Studio"
               >
-                <Youtube className="w-5 h-5" />
+                <Mail className="w-5 h-5" />
               </a>
               <a
-                href="https://x.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="tel:+919342331802"
                 onClick={() => soundFx.playPop()}
-                className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-cyan-400 text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
-                aria-label="X (Twitter)"
+                className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-[#25A727] text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
+                aria-label="Call +91 93423 31802"
               >
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => soundFx.playPop()}
-                className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-cyan-400 text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
-                aria-label="Instagram"
-              >
-                <Instagram className="w-5 h-5" />
+                <PhoneCall className="w-5 h-5" />
               </a>
             </div>
           </div>

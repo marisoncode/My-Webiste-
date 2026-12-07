@@ -245,13 +245,20 @@ export default function HomeDualShowcase({ onNavigate }) {
             )}
           </AnimatePresence>
 
-          {/* Unified Studio & Academy Metrics Strip */}
+          {/* Dynamic Metrics Strip (Matches Selected Tab) */}
           <div className="grid grid-cols-3 gap-3">
-            {[
-              { icon: Zap, val: '0.6s', label: 'Site Speed' },
-              { icon: TrendingUp, val: '99+', label: 'SEO Score' },
-              { icon: CheckCircle2, val: '6 Courses', label: 'Live Code' }
-            ].map((metric) => {
+            {(activeTab === 'studio'
+              ? [
+                  { icon: Zap, val: '0.6s', label: 'Site Speed' },
+                  { icon: TrendingUp, val: '99+', label: 'SEO Score' },
+                  { icon: CheckCircle2, val: '48–72h', label: 'Fast Launch' }
+                ]
+              : [
+                  { icon: Terminal, val: '100% Live', label: 'Online Classes' },
+                  { icon: CheckCircle2, val: '1-on-1', label: 'Doubt Clearing' },
+                  { icon: Layers, val: '6 Courses', label: 'Real Projects' }
+                ]
+            ).map((metric) => {
               const MetricIcon = metric.icon;
               return (
                 <div
