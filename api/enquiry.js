@@ -55,7 +55,18 @@ export default async function handler(req, res) {
       replyTo: email,
       subject: `New Enquiry: ${service || 'General'} — from ${name}`,
       html: `
-        <div style="font-family:Segoe UI,Arial,sans-serif;background:#eefbee;padding:24px;">
+        <!DOCTYPE html>
+        <html>
+          <head>
+            <meta charset="UTF-8" />
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+            <style>
+              @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+              body, div, p, h1, h2, a, span { font-family: 'Poppins', 'Segoe UI', Arial, sans-serif !important; }
+            </style>
+          </head>
+          <body style="margin:0;padding:0;background:#eefbee;font-family:'Poppins','Segoe UI',Arial,sans-serif;">
+            <div style="font-family:'Poppins','Segoe UI',Arial,sans-serif;background:#eefbee;padding:24px;">
           <div style="max-width:600px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden;border:1px solid #adebad;">
             <div style="background:#07292B;padding:24px 28px;color:#fff;display:flex;align-items:center;">
               <img src="cid:helloworldlogo" alt="Hello World Studio" width="52" height="52" style="border-radius:12px;background:#fff;padding:4px;border:2px solid #3ec740;vertical-align:middle;" />
@@ -74,7 +85,8 @@ export default async function handler(req, res) {
               <p><strong>Details:</strong><br/>${escapeHtml(description || 'No additional notes.').replace(/\n/g, '<br/>')}</p>
             </div>
           </div>
-        </div>`,
+          </body>
+        </html>`,
       attachments: [logoAttachment]
     });
 
@@ -83,7 +95,18 @@ export default async function handler(req, res) {
       to: email,
       subject: 'Thank you for your enquiry — Hello World Studio',
       html: `
-        <div style="font-family:Segoe UI,Arial,sans-serif;background:#eefbee;padding:28px;">
+        <!DOCTYPE html>
+        <html>
+          <head>
+            <meta charset="UTF-8" />
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+            <style>
+              @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+              body, div, p, h1, h2, a, span { font-family: 'Poppins', 'Segoe UI', Arial, sans-serif !important; }
+            </style>
+          </head>
+          <body style="margin:0;padding:0;background:#eefbee;font-family:'Poppins','Segoe UI',Arial,sans-serif;">
+            <div style="font-family:'Poppins','Segoe UI',Arial,sans-serif;background:#eefbee;padding:28px;">
           <div style="max-width:560px;margin:0 auto;background:#fff;border-radius:22px;overflow:hidden;border:2px solid #76dc78;text-align:center;">
             <div style="background:#07292B;padding:30px 24px;color:#fff;">
               <img src="cid:helloworldlogo" alt="Hello World Studio" width="68" height="68" style="border-radius:16px;background:#fff;padding:6px;border:3px solid #3ec740;margin-bottom:10px;" />
@@ -100,7 +123,8 @@ export default async function handler(req, res) {
               </a>
             </div>
           </div>
-        </div>`,
+          </body>
+        </html>`,
       attachments: [logoAttachment]
     });
 

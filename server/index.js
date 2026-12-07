@@ -38,7 +38,15 @@ function buildAdminEmailHtml({ name, email, phone, businessName, service, descri
   return `
   <!DOCTYPE html>
   <html>
-    <body style="margin:0;padding:0;background-color:#eefbee;font-family:'Segoe UI',Arial,sans-serif;color:#0f172a;">
+    <head>
+      <meta charset="UTF-8" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+      <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+        body, table, td, div, p, h1, h2, a, span { font-family: 'Poppins', 'Segoe UI', Arial, sans-serif !important; }
+      </style>
+    </head>
+    <body style="margin:0;padding:0;background-color:#eefbee;font-family:'Poppins','Segoe UI',Arial,sans-serif;color:#0f172a;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="padding:32px 16px;background-color:#eefbee;">
         <tr>
           <td align="center">
@@ -121,7 +129,15 @@ function buildVisitorAutoReplyHtml({ name, service }) {
   return `
   <!DOCTYPE html>
   <html>
-    <body style="margin:0;padding:0;background-color:#eefbee;font-family:'Segoe UI',Arial,sans-serif;color:#0f172a;">
+    <head>
+      <meta charset="UTF-8" />
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+      <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
+        body, table, td, div, p, h1, h2, a, span { font-family: 'Poppins', 'Segoe UI', Arial, sans-serif !important; }
+      </style>
+    </head>
+    <body style="margin:0;padding:0;background-color:#eefbee;font-family:'Poppins','Segoe UI',Arial,sans-serif;color:#0f172a;">
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="padding:36px 16px;background-color:#eefbee;">
         <tr>
           <td align="center">

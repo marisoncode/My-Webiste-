@@ -65,8 +65,8 @@ export default {
       },
       fontFamily: {
         sans: ['Poppins', 'system-ui', 'sans-serif'],
-        display: ['Montserrat', 'Poppins', 'sans-serif'],
-        heading: ['Montserrat', 'Poppins', 'sans-serif'],
+        display: ['Poppins', 'system-ui', 'sans-serif'],
+        heading: ['Poppins', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
