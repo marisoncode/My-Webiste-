@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { X, MessageCircle, CheckCircle2, GraduationCap, Globe, Send, Sparkles } from 'lucide-react';
+import { X, MessageCircle, CheckCircle2, GraduationCap, Globe, Send } from 'lucide-react';
 import { soundFx } from '../utils/soundEffects';
 
 const STUDIO_SERVICES = [
@@ -41,6 +41,15 @@ export default function FreeCounsellingModal({ isOpen, onClose, initialMode = 'a
       setErrorMsg('');
     }
   }, [isOpen, initialMode, initialTopic]);
+
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
 
   const handleTabSwitch = (mode) => {
     soundFx.playClick();
@@ -123,28 +132,28 @@ export default function FreeCounsellingModal({ isOpen, onClose, initialMode = 'a
 
               <button
                 type="button"
-                onClick={onClose}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  soundFx.playClick();
+                  onClose();
+                }}
                 aria-label="Close popup"
-                className="group absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-[#07292B] dark:hover:bg-[#25A727] text-zinc-700 dark:text-zinc-200 hover:text-white border border-zinc-200 dark:border-zinc-700 flex items-center justify-center transition-all duration-300 shadow-xs"
+                className="group absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-[#07292B] dark:hover:bg-[#25A727] text-zinc-700 dark:text-zinc-200 hover:text-white border border-zinc-200 dark:border-zinc-700 flex items-center justify-center transition-colors duration-150 shadow-xs cursor-pointer"
               >
-                <X className="w-4 h-4 transition-transform duration-300 group-hover:rotate-90" />
+                <X className="w-4 h-4 transition-transform duration-150 ease-out group-hover:rotate-180" />
               </button>
 
-              <div className="relative z-10 flex items-center gap-4 pr-10">
+              <div className="relative z-10 flex items-center gap-4 pr-12">
                 <img
                   src="/helloworld-logo.jpg"
                   alt="Hello World Studio Logo"
                   className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover bg-white p-0.5 border-2 border-[#25A727] shadow-md shrink-0"
                 />
                 <div>
-                  <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#19A12B] text-[11.5px] font-extrabold uppercase tracking-wider text-[#19A12B] dark:text-[#76dc78] mb-1">
-                    <Sparkles className="w-3 h-3" />
-                    <span>Join Now • Quick Enquiry</span>
-                  </div>
                   <h3 className="text-xl sm:text-2xl font-black text-[#07292B] dark:text-white font-display leading-tight">
                     Hello World Studio
                   </h3>
-                  <p className="text-[13px] font-semibold text-zinc-500 dark:text-zinc-400">
+                  <p className="text-[13px] font-semibold text-zinc-500 dark:text-zinc-400 mt-0.5">
                     Learn it. Build it. Launch it.
                   </p>
                 </div>
