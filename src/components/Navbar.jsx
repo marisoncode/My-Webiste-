@@ -51,12 +51,12 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
   return (
     <>
       {/* Ocean-Academy-Sized Floating Island Dock Navigation */}
-      <header className="fixed top-2.5 sm:top-4 inset-x-0 z-40 flex justify-center px-3 sm:px-6 lg:px-8 pointer-events-none">
+      <header className="fixed top-2 sm:top-3 inset-x-0 z-40 flex justify-center px-3 sm:px-6 lg:px-8 pointer-events-none">
         <motion.div
           initial={{ y: -24, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.4 }}
-          className={`pointer-events-auto w-full max-w-[1520px] min-h-[72px] sm:min-h-[82px] lg:min-h-[90px] flex items-center justify-between gap-3 sm:gap-5 lg:gap-8 px-4 py-2.5 sm:px-7 sm:py-3 lg:px-10 lg:py-3.5 rounded-full transition-all duration-300 bg-white/95 dark:bg-zinc-900/95 border border-zinc-200/90 dark:border-zinc-800 shadow-sm backdrop-blur-xl ${
+          className={`pointer-events-auto w-full max-w-[1520px] min-h-[64px] sm:min-h-[72px] lg:min-h-[76px] flex items-center justify-between gap-3 sm:gap-5 lg:gap-8 px-4 py-2 sm:px-6 sm:py-2.5 lg:px-8 lg:py-2.5 rounded-full transition-all duration-300 bg-white/95 dark:bg-zinc-900/95 border border-zinc-200/90 dark:border-zinc-800 shadow-sm backdrop-blur-xl ${
             isScrolled ? 'shadow-md' : ''
           }`}
         >
@@ -68,13 +68,13 @@ export default function Navbar({ onOpenQuote, onNavigate, darkMode, onToggleDark
               if (onNavigate) onNavigate('home');
               else window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="flex items-center gap-3 sm:gap-4 group focus:outline-none shrink-0"
+            className="flex items-center gap-3 sm:gap-3.5 group focus:outline-none shrink-0"
             aria-label="Hello World Studio Home"
           >
             <img
               src="/helloworld-logo.jpg"
               alt="Hello World Studio Logo"
-              className="h-12 w-12 sm:h-14 sm:w-14 lg:h-16 lg:w-16 rounded-full object-cover bg-white border-2 border-teal-200 dark:border-zinc-700 shrink-0 shadow-xs"
+              className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover bg-white border-2 border-teal-200 dark:border-zinc-700 shrink-0 shadow-xs"
             />
             <div className="flex flex-col text-left leading-tight">
               <span className="text-base sm:text-lg lg:text-xl xl:text-[22px] font-black tracking-tight font-display text-[#07292B] dark:text-white group-hover:text-[#25A727] transition-colors">

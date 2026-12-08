@@ -13,7 +13,7 @@ export default function FaqSection({ onBackHome, onContact }) {
   };
 
   return (
-    <section id="faq" className="pt-32 pb-24 md:pt-36 md:pb-32 min-h-[82vh] relative bg-[#FFFFFF] dark:bg-zinc-950 overflow-hidden transition-colors duration-300">
+    <section id="faq" className="pt-24 pb-16 md:pt-28 md:pb-24 min-h-[82vh] relative bg-[#FFFFFF] dark:bg-zinc-950 overflow-hidden transition-colors duration-300">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {onBackHome && (
           <div className="mb-8">

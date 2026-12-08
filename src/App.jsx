@@ -13,6 +13,7 @@ import FaqSection from './components/FaqSection';
 import ContactPage from './components/ContactPage';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import FreeCounsellingModal from './components/FreeCounsellingModal';
 import SectionTransition from './components/SectionTransition';
 import ScrollToTopRing from './components/ScrollToTopRing';
 import StormThunderOverlay from './components/StormThunderOverlay';
@@ -29,6 +30,11 @@ const getPageFromLocation = () => {
 
 export default function App() {
   const [prefilledService, setPrefilledService] = useState('');
+  const [counsellingModal, setCounsellingModal] = useState({
+    open: false,
+    mode: 'academy',
+    topic: ''
+  });
   const [scrollTopPct, setScrollTopPct] = useState(0);
   const [darkMode, setDarkMode] = useState(() => {
     try {
@@ -120,25 +126,16 @@ export default function App() {
   };
 
   useEffect(() => {
-    try {
-      if (sessionStorage.getItem('hw_join_popup_seen')) return undefined;
-    } catch {
-      // ignore storage errors
-    }
+    if (counsellingModal.open) return undefined;
     const timer = setTimeout(() => {
-      setCounsellingModal((prev) => ({
-        ...prev,
+      setCounsellingModal({
         open: true,
-        mode: currentPage === 'studio' ? 'studio' : 'academy'
-      }));
-      try {
-        sessionStorage.setItem('hw_join_popup_seen', '1');
-      } catch {
-        // ignore storage errors
-      }
-    }, 3500);
+        mode: currentPage === 'studio' ? 'studio' : 'academy',
+        topic: ''
+      });
+    }, 30000);
     return () => clearTimeout(timer);
-  }, []);
+  }, [counsellingModal.open, currentPage]);
   const WHATSAPP_NUMBER = "919342331802";
 
   const handleSelectService = (serviceName) => {
@@ -279,6 +276,14 @@ export default function App() {
 
       {/* Architectural Footer */}
       <Footer onNavigate={navigateTo} />
+
+      {/* Join Now / Free Counselling Modal */}
+      <FreeCounsellingModal
+        isOpen={counsellingModal.open}
+        onClose={() => setCounsellingModal((prev) => ({ ...prev, open: false }))}
+        initialMode={counsellingModal.mode}
+        initialTopic={counsellingModal.topic}
+      />
 
       {/* Circular Scroll-Progress Back-to-Top Button (Bottom-Left) */}
       <ScrollToTopRing />

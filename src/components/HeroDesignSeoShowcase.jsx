@@ -25,7 +25,7 @@ const THEME_SWATCHES = [
 ];
 
 const DEVICES = [
-  { id: 'mobile', label: 'Mobile', widthClass: 'w-56 max-w-full', badge: '375px', icon: Smartphone },
+  { id: 'mobile', label: 'Mobile', widthClass: 'w-[225px] max-w-full', badge: '375px', icon: Smartphone },
   { id: 'tablet', label: 'Tab', widthClass: 'w-[82%] max-w-full', badge: '768px', icon: Tablet },
   { id: 'desktop', label: 'Desktop', widthClass: 'w-full', badge: '1440px', icon: Monitor }
 ];
@@ -91,7 +91,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
 
   return (
     <div
-      className="w-full max-w-[640px] mx-auto lg:ml-auto lg:mr-0 py-2 sm:py-4 select-none"
+      className="w-full max-w-[580px] mx-auto lg:ml-auto lg:mr-0 py-1 sm:py-2 select-none"
       style={{ perspective: 1200 }}
     >
       <motion.div
@@ -107,7 +107,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
           rotateY,
           transformStyle: 'preserve-3d'
         }}
-        className="relative w-full min-h-[370px] sm:min-h-0 sm:aspect-square cursor-pointer group"
+        className="relative w-full h-[405px] sm:h-[430px] lg:h-[445px] cursor-pointer group"
       >
         {/* Back 3D Depth Plate (Offset in Z-space) */}
         <div
@@ -117,12 +117,12 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
 
         {/* Main 3D Foreground Studio Card */}
         <div
-          className="run-border-card w-full h-full rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-xl p-5 sm:p-7 flex flex-col justify-between relative overflow-hidden transition-colors z-10"
+          className="run-border-card w-full h-full rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-xl p-4 sm:p-6 flex flex-col justify-between relative overflow-hidden transition-colors z-10"
         >
           <RunningBorder rx={24} />
 
           {/* Top Bar: Interactive Mode Switcher */}
-          <div className="flex items-center justify-between gap-2 pb-4 border-b border-zinc-200/80 dark:border-zinc-800">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-zinc-200/80 dark:border-zinc-800">
             <div className="flex items-center gap-1.5">
               <span className="w-3 h-3 rounded-full bg-rose-500" />
               <span className="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700" />
@@ -164,7 +164,7 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
           </div>
 
           {/* Interactive Body */}
-          <div className="flex-1 py-4 flex flex-col justify-center overflow-hidden">
+          <div className="flex-1 min-h-0 py-3 flex flex-col justify-center overflow-hidden">
             <AnimatePresence mode="wait">
               {activeTab === 'design' ? (
                 <motion.div
@@ -224,51 +224,51 @@ export default function HeroDesignSeoShowcase({ siteMode = 'studio' }) {
                   </div>
 
                   {/* Live Website Mockup Canvas */}
-                  <div className="flex-1 rounded-2xl bg-zinc-100/80 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 p-3 sm:p-4 flex items-center justify-center overflow-hidden">
+                  <div className="flex-1 min-h-0 rounded-2xl bg-zinc-100/80 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 p-3 flex items-center justify-center overflow-hidden">
                     <div
-                      className={`bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-sm p-3.5 sm:p-4 transition-all duration-500 flex flex-col justify-between h-full ${currentDevice.widthClass}`}
+                      className={`bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-sm p-3 sm:p-3.5 transition-all duration-500 flex flex-col justify-between h-full overflow-hidden ${currentDevice.widthClass}`}
                     >
-                      <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className={`px-2 py-0.5 rounded-full text-[13px] sm:text-[13px] font-bold border transition-colors whitespace-nowrap ${swatch.pill}`}>
+                      <div className="flex items-center justify-between gap-2 mb-1.5">
+                        <span className={`px-2 py-0.5 rounded-full text-[11.5px] font-bold border transition-colors whitespace-nowrap ${swatch.pill}`}>
                           ✦ {swatch.name} • {currentDevice.badge}
                         </span>
                         <div className="flex gap-1 shrink-0">
-                          <span className="w-4 sm:w-5 h-1.5 rounded-full bg-zinc-300 dark:bg-zinc-600" />
-                          <span className="w-4 sm:w-5 h-1.5 rounded-full bg-zinc-300 dark:bg-zinc-600" />
+                          <span className="w-4 h-1.5 rounded-full bg-zinc-300 dark:bg-zinc-600" />
+                          <span className="w-4 h-1.5 rounded-full bg-zinc-300 dark:bg-zinc-600" />
                         </div>
                       </div>
 
-                      <div className="space-y-1.5 sm:space-y-2 my-auto">
-                        <div className="text-sm sm:text-lg font-black text-zinc-950 dark:text-white font-display leading-tight">
+                      <div className="space-y-1 my-auto">
+                        <div className="text-[14.5px] sm:text-base font-black text-zinc-950 dark:text-white font-display leading-tight">
                           {isAcademy ? (
                             <>Code Live. <span className={swatch.text}>Build Apps</span> Step-by-Step.</>
                           ) : (
                             <>Crafted to <span className={swatch.text}>Convert</span> Visitors.</>
                           )}
                         </div>
-                        <p className="text-[14px] sm:text-[15px] text-zinc-700 dark:text-zinc-300 leading-snug font-medium">
+                        <p className="text-[12.5px] sm:text-[13.5px] text-zinc-700 dark:text-zinc-300 leading-snug font-medium line-clamp-2">
                           {isAcademy
                             ? 'HTML, CSS, JavaScript, React & MERN Stack taught live online.'
                             : 'Bespoke React UI + mobile-first layout engineered for instant trust.'}
                         </p>
-                        <div className="pt-1 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                          <span className={`px-3 py-1 rounded-full text-[13px] sm:text-[13px] font-bold text-white whitespace-nowrap ${swatch.bg}`}>
+                        <div className="pt-1 flex flex-wrap items-center gap-1.5">
+                          <span className={`px-2.5 py-0.5 rounded-full text-[11.5px] font-bold text-white whitespace-nowrap ${swatch.bg}`}>
                             {isAcademy ? 'Join Live Batch' : 'Get Started'}
                           </span>
-                          <span className="px-3 py-1 rounded-full text-[13px] sm:text-[13px] font-bold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 whitespace-nowrap">
+                          <span className="px-2.5 py-0.5 rounded-full text-[11.5px] font-bold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 whitespace-nowrap">
                             {isAcademy ? 'View Syllabus' : 'View Work'}
                           </span>
                         </div>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-2 pt-2 border-t border-zinc-200 dark:border-zinc-800 mt-2">
-                        <div className="p-1.5 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
-                          <div className="text-[13px] sm:text-[13px] font-black text-zinc-950 dark:text-white">{isAcademy ? '100%' : '0.6s'}</div>
-                          <div className="text-[13px] sm:text-[13px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Live Online' : 'Fast Load'}</div>
+                      <div className="grid grid-cols-2 gap-2 pt-1.5 border-t border-zinc-200 dark:border-zinc-800 mt-1.5">
+                        <div className="p-1 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
+                          <div className="text-[12px] font-black text-zinc-950 dark:text-white">{isAcademy ? '100%' : '0.6s'}</div>
+                          <div className="text-[11px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Live Online' : 'Fast Load'}</div>
                         </div>
-                        <div className="p-1.5 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
-                          <div className="text-[13px] sm:text-[13px] font-black text-zinc-950 dark:text-white">{isAcademy ? '1-on-1' : '100%'}</div>
-                          <div className="text-[13px] sm:text-[13px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Doubt Clear' : 'Mobile Ready'}</div>
+                        <div className="p-1 rounded-lg bg-zinc-50 dark:bg-zinc-950 border border-zinc-200/70 dark:border-zinc-800 text-center">
+                          <div className="text-[12px] font-black text-zinc-950 dark:text-white">{isAcademy ? '1-on-1' : '100%'}</div>
+                          <div className="text-[11px] font-semibold text-zinc-600 dark:text-zinc-400">{isAcademy ? 'Doubt Clear' : 'Mobile Ready'}</div>
                         </div>
                       </div>
                     </div>

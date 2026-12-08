@@ -111,69 +111,66 @@ export default function FreeCounsellingModal({ isOpen, onClose, initialMode = 'a
             exit={{ opacity: 0, scale: 0.95, y: 10 }}
             transition={{ duration: 0.22 }}
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-lg rounded-3xl bg-white dark:bg-zinc-900 border-2 border-[#25A727]/40 shadow-2xl overflow-hidden relative my-auto"
+            className="w-full max-w-lg rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-800 shadow-[0_24px_64px_rgba(7,41,43,0.22)] overflow-hidden relative my-auto"
           >
-            {/* Branded Top Card Header with Logo & Pattern */}
-            <div className="relative bg-[#07292B] text-white px-6 py-5 sm:px-7 sm:py-6 overflow-hidden">
-              {/* Subtle Geometric Dot Pattern */}
-              <div
-                className="absolute inset-0 opacity-15 pointer-events-none"
-                style={{
-                  backgroundImage: 'radial-gradient(#76dc78 1.2px, transparent 1.2px)',
-                  backgroundSize: '16px 16px'
-                }}
-              />
+            {/* Top Brand Accent Strip */}
+            <div className="h-1.5 w-full bg-gradient-to-r from-[#07292B] via-[#25A727] to-[#3ec740]" />
+
+            {/* Stunning White Card Header with Logo & Subtle Mint Glow */}
+            <div className="relative bg-white dark:bg-zinc-900 px-6 pt-5 pb-4 sm:px-7 sm:pt-6 sm:pb-5 border-b border-zinc-100 dark:border-zinc-800 overflow-hidden">
+              <div className="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-[#25A727]/10 blur-2xl pointer-events-none" />
+              <div className="absolute -bottom-10 -left-10 w-36 h-36 rounded-full bg-teal-400/10 blur-2xl pointer-events-none" />
 
               <button
                 type="button"
                 onClick={onClose}
                 aria-label="Close popup"
-                className="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/15 hover:bg-[#25A727] text-white flex items-center justify-center transition-colors"
+                className="group absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 hover:bg-[#07292B] dark:hover:bg-[#25A727] text-zinc-700 dark:text-zinc-200 hover:text-white border border-zinc-200 dark:border-zinc-700 flex items-center justify-center transition-all duration-300 shadow-xs"
               >
-                <X className="w-4 h-4" />
+                <X className="w-4 h-4 transition-transform duration-300 group-hover:rotate-90" />
               </button>
 
-              <div className="relative z-10 flex items-center gap-4 pr-8">
+              <div className="relative z-10 flex items-center gap-4 pr-10">
                 <img
                   src="/helloworld-logo.jpg"
                   alt="Hello World Studio Logo"
-                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover bg-white p-0.5 border-2 border-[#25A727] shadow-lg shrink-0"
+                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover bg-white p-0.5 border-2 border-[#25A727] shadow-md shrink-0"
                 />
                 <div>
-                  <div className="inline-flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-wider text-[#76dc78]">
-                    <Sparkles className="w-3.5 h-3.5" />
+                  <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-[#07292B] border border-teal-200 dark:border-[#19A12B] text-[11.5px] font-extrabold uppercase tracking-wider text-[#19A12B] dark:text-[#76dc78] mb-1">
+                    <Sparkles className="w-3 h-3" />
                     <span>Join Now • Quick Enquiry</span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-black text-white font-display leading-tight">
+                  <h3 className="text-xl sm:text-2xl font-black text-[#07292B] dark:text-white font-display leading-tight">
                     Hello World Studio
                   </h3>
-                  <p className="text-[13px] text-zinc-200">
+                  <p className="text-[13px] font-semibold text-zinc-500 dark:text-zinc-400">
                     Learn it. Build it. Launch it.
                   </p>
                 </div>
               </div>
 
-              {/* Split Tab Switcher: Web Design Enquiry vs Online Class Enquiry */}
-              <div className="relative z-10 mt-5 grid grid-cols-2 gap-2 p-1.5 rounded-2xl bg-black/30 border border-white/10">
+              {/* Clean White/Mint Split Tab Switcher */}
+              <div className="relative z-10 mt-4 grid grid-cols-2 gap-1.5 p-1.5 rounded-2xl bg-zinc-100/90 dark:bg-zinc-950 border border-zinc-200/80 dark:border-zinc-800">
                 <button
                   type="button"
                   onClick={() => handleTabSwitch('studio')}
-                  className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[14px] font-bold flex items-center justify-center gap-2 transition-all ${
+                  className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[13.5px] font-bold flex items-center justify-center gap-2 transition-all ${
                     !isAcademy
-                      ? 'bg-[#25A727] text-white shadow-md'
-                      : 'text-zinc-200 hover:bg-white/10'
+                      ? 'bg-[#07292B] text-white shadow-sm'
+                      : 'text-zinc-700 dark:text-zinc-300 hover:bg-white dark:hover:bg-zinc-900'
                   }`}
                 >
-                  <Globe className="w-4 h-4 shrink-0" />
+                  <Globe className={`w-4 h-4 shrink-0 ${!isAcademy ? 'text-[#76dc78]' : 'text-[#25A727]'}`} />
                   <span>Web Design Enquiry</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => handleTabSwitch('academy')}
-                  className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[14px] font-bold flex items-center justify-center gap-2 transition-all ${
+                  className={`py-2.5 px-3 rounded-xl text-[13px] sm:text-[13.5px] font-bold flex items-center justify-center gap-2 transition-all ${
                     isAcademy
-                      ? 'bg-[#25A727] text-white shadow-md'
-                      : 'text-zinc-200 hover:bg-white/10'
+                      ? 'bg-[#25A727] text-white shadow-sm'
+                      : 'text-zinc-700 dark:text-zinc-300 hover:bg-white dark:hover:bg-zinc-900'
                   }`}
                 >
                   <GraduationCap className="w-4 h-4 shrink-0" />
@@ -182,8 +179,8 @@ export default function FreeCounsellingModal({ isOpen, onClose, initialMode = 'a
               </div>
             </div>
 
-            {/* Form Body */}
-            <div className="p-6 sm:p-7">
+            {/* Crisp White Form Body */}
+            <div className="p-6 sm:p-7 bg-white dark:bg-zinc-900">
               {sent ? (
                 <div className="p-5 rounded-2xl bg-teal-50 dark:bg-[#07292B]/40 border border-teal-200 dark:border-[#19A12B] text-center space-y-3">
                   <CheckCircle2 className="w-11 h-11 text-[#25A727] mx-auto" />
