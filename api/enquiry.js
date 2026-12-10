@@ -16,7 +16,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ ok: false, error: 'Name and email are required.' });
   }
 
-  const GMAIL_USER = process.env.GMAIL_USER || 'helloworldstudioacademy@gmail.com';
+  const GMAIL_USER = process.env.GMAIL_USER || 'support@helloworldstudio.in';
   const GMAIL_APP_PASSWORD = (process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, '');
 
   if (!GMAIL_APP_PASSWORD) {

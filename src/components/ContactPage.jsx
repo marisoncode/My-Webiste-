@@ -105,7 +105,7 @@ export default function ContactPage({ onBackHome, prefilledService }) {
                   </a>
 
                   <a
-                    href="mailto:helloworldstudioacademy@gmail.com"
+                    href="mailto:marison@helloworldstudio.in"
                     onClick={() => soundFx.playClick()}
                     className="p-4 rounded-2xl bg-[#fafaf9] dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 hover:border-[#25A727] transition-all flex items-center gap-3.5 group"
                   >
@@ -117,7 +117,7 @@ export default function ContactPage({ onBackHome, prefilledService }) {
                         Email Address
                       </div>
                       <div className="text-[14px] sm:text-[15px] font-black text-zinc-950 dark:text-white truncate">
-                        helloworldstudioacademy@gmail.com
+                        marison@helloworldstudio.in
                       </div>
                     </div>
                   </a>

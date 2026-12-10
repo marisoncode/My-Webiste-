@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 5000;
 app.use(cors());
 app.use(express.json());
 
-const GMAIL_USER = process.env.GMAIL_USER || 'helloworldstudioacademy@gmail.com';
+const GMAIL_USER = process.env.GMAIL_USER || 'support@helloworldstudio.in';
 const GMAIL_APP_PASSWORD = (process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, '');
 const LOGO_PATH = path.resolve(__dirname, '../public/helloworld-logo.jpg');
 

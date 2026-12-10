@@ -73,7 +73,7 @@ export default function Footer({ onNavigate }) {
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="mailto:helloworldstudioacademy@gmail.com"
+                href="mailto:support@helloworldstudio.in"
                 onClick={() => soundFx.playPop()}
                 className="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-[#25A727] text-slate-300 hover:text-white flex items-center justify-center transition-all hover:scale-110 shadow-sm"
                 aria-label="Email Hello World Studio"
@@ -248,8 +248,8 @@ export default function Footer({ onNavigate }) {
             <ul className="space-y-3 text-sm text-zinc-200 font-medium">
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#25A727] shrink-0" />
-                <a href="mailto:helloworldstudioacademy@gmail.com" className="text-[14px] sm:text-[15px] hover:text-[#25A727] transition-colors break-all sm:break-normal">
-                  helloworldstudioacademy@gmail.com
+                <a href="mailto:support@helloworldstudio.in" className="text-[14px] sm:text-[15px] hover:text-[#25A727] transition-colors break-all sm:break-normal">
+                  support@helloworldstudio.in
                 </a>
               </li>
               <li className="flex items-center gap-2.5">

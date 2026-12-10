@@ -223,7 +223,7 @@ export function buildAdminEmailHtml({
             <tr>
               <td style="background-color:#f8fcfa;padding:18px 32px;border-top:1px solid #e2f2e7;text-align:center;font-size:12px;color:#52686A;line-height:1.6;">
                 <strong style="color:#07292B;">Hello World Studio</strong> • Marison M • Puducherry &amp; Online Worldwide<br/>
-                +91 93423 31802 • helloworldstudioacademy@gmail.com
+                +91 93423 31802 • support@helloworldstudio.in
               </td>
             </tr>
           </table>
@@ -245,7 +245,7 @@ export function buildVisitorAutoReplyHtml({ name, service, source, submittedAt, 
         timeStyle: 'short'
       })
   );
-  const contactEmail = escapeHtml(studioEmail || 'helloworldstudioacademy@gmail.com');
+  const contactEmail = escapeHtml(studioEmail || 'support@helloworldstudio.in');
   const isAcademy = isAcademyEnquiry(service, source);
 
   const whatsappUrl = `https://wa.me/919342331802?text=${encodeURIComponent(
